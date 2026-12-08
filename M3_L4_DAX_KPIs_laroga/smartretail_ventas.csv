@@ -1,0 +1,101 @@
+Fecha_Venta,Sucursal,Categoria_Producto,Producto,Unidades_Vendidas,Precio_Unitario,Costo_Unitario,Ingreso_Total,Costo_Total,Ganancia_Bruta
+2023-01-01,Salta,Moda,Zapatillas,5,80,50,400,250,150
+2023-01-02,Mendoza,Moda,Zapatillas,3,80,50,240,150,90
+2023-01-03,Ciudad Autónoma de Buenos Aires,Moda,Zapatillas,2,80,50,160,100,60
+2023-01-04,Ciudad Autónoma de Buenos Aires,Juguetería,Juego de mesa,4,50,30,200,120,80
+2023-01-05,Ciudad Autónoma de Buenos Aires,Juguetería,Juego de mesa,6,50,30,300,180,120
+2023-01-06,Salta,Tecnología,Smartphone,5,300,200,1500,1000,500
+2023-01-07,Salta,Tecnología,Smartphone,3,300,200,900,600,300
+2023-01-08,Mendoza,Juguetería,Juego de mesa,2,50,30,100,60,40
+2023-01-09,Ushuaia,Tecnología,Smartphone,4,300,200,1200,800,400
+2023-01-10,Salta,Moda,Zapatillas,6,80,50,480,300,180
+2023-01-11,Ushuaia,Tecnología,Smartphone,5,300,200,1500,1000,500
+2023-01-12,Mendoza,Electrodomésticos,Heladera,3,450,300,1350,900,450
+2023-01-13,Ushuaia,Hogar,Aspiradora,2,150,100,300,200,100
+2023-01-14,Salta,Moda,Zapatillas,4,80,50,320,200,120
+2023-01-15,Mendoza,Tecnología,Smartphone,6,300,200,1800,1200,600
+2023-01-16,Ciudad Autónoma de Buenos Aires,Hogar,Aspiradora,5,150,100,750,500,250
+2023-01-17,Mendoza,Tecnología,Smartphone,3,300,200,900,600,300
+2023-01-18,Ciudad Autónoma de Buenos Aires,Hogar,Aspiradora,2,150,100,300,200,100
+2023-01-19,Ushuaia,Tecnología,Smartphone,4,300,200,1200,800,400
+2023-01-20,Ciudad Autónoma de Buenos Aires,Juguetería,Juego de mesa,6,50,30,300,180,120
+2023-01-21,Ushuaia,Hogar,Aspiradora,5,150,100,750,500,250
+2023-01-22,Ushuaia,Tecnología,Smartphone,3,300,200,900,600,300
+2023-01-23,Salta,Hogar,Aspiradora,2,150,100,300,200,100
+2023-01-24,Ushuaia,Moda,Zapatillas,4,80,50,320,200,120
+2023-01-25,Salta,Hogar,Aspiradora,6,150,100,900,600,300
+2023-01-26,Mendoza,Moda,Zapatillas,5,80,50,400,250,150
+2023-01-27,Mendoza,Tecnología,Smartphone,3,300,200,900,600,300
+2023-01-28,Salta,Hogar,Aspiradora,2,150,100,300,200,100
+2023-01-29,Ciudad Autónoma de Buenos Aires,Hogar,Aspiradora,4,150,100,600,400,200
+2023-01-30,Salta,Moda,Zapatillas,6,80,50,480,300,180
+2023-01-31,Mendoza,Moda,Zapatillas,5,80,50,400,250,150
+2023-02-01,Ciudad Autónoma de Buenos Aires,Juguetería,Juego de mesa,3,50,30,150,90,60
+2023-02-02,Ciudad Autónoma de Buenos Aires,Moda,Zapatillas,2,80,50,160,100,60
+2023-02-03,Salta,Juguetería,Juego de mesa,4,50,30,200,120,80
+2023-02-04,Ushuaia,Hogar,Aspiradora,6,150,100,900,600,300
+2023-02-05,Ciudad Autónoma de Buenos Aires,Juguetería,Juego de mesa,5,50,30,250,150,100
+2023-02-06,Mendoza,Juguetería,Juego de mesa,3,50,30,150,90,60
+2023-02-07,Ciudad Autónoma de Buenos Aires,Hogar,Aspiradora,2,150,100,300,200,100
+2023-02-08,Ushuaia,Tecnología,Smartphone,4,300,200,1200,800,400
+2023-02-09,Ciudad Autónoma de Buenos Aires,Hogar,Aspiradora,6,150,100,900,600,300
+2023-02-10,Ciudad Autónoma de Buenos Aires,Juguetería,Juego de mesa,5,50,30,250,150,100
+2023-02-11,Mendoza,Tecnología,Smartphone,3,300,200,900,600,300
+2023-02-12,Mendoza,Hogar,Aspiradora,2,150,100,300,200,100
+2023-02-13,Salta,Juguetería,Juego de mesa,4,50,30,200,120,80
+2023-02-14,Salta,Tecnología,Smartphone,6,300,200,1800,1200,600
+2023-02-15,Mendoza,Juguetería,Juego de mesa,5,50,30,250,150,100
+2023-02-16,Ciudad Autónoma de Buenos Aires,Tecnología,Smartphone,3,300,200,900,600,300
+2023-02-17,Ciudad Autónoma de Buenos Aires,Juguetería,Juego de mesa,2,50,30,100,60,40
+2023-02-18,Ciudad Autónoma de Buenos Aires,Juguetería,Juego de mesa,4,50,30,200,120,80
+2023-02-19,Salta,Moda,Zapatillas,6,80,50,480,300,180
+2023-02-20,Ushuaia,Hogar,Aspiradora,5,150,100,750,500,250
+2023-02-21,Salta,Tecnología,Smartphone,3,300,200,900,600,300
+2023-02-22,Ciudad Autónoma de Buenos Aires,Hogar,Aspiradora,2,150,100,300,200,100
+2023-02-23,Ciudad Autónoma de Buenos Aires,Hogar,Aspiradora,4,150,100,600,400,200
+2023-02-24,Ciudad Autónoma de Buenos Aires,Moda,Zapatillas,6,80,50,480,300,180
+2023-02-25,Salta,Hogar,Aspiradora,5,150,100,750,500,250
+2023-02-26,Ciudad Autónoma de Buenos Aires,Electrodomésticos,Heladera,3,450,300,1350,900,450
+2023-02-27,Mendoza,Tecnología,Smartphone,2,300,200,600,400,200
+2023-02-28,Mendoza,Hogar,Aspiradora,4,150,100,600,400,200
+2023-03-01,Mendoza,Electrodomésticos,Heladera,6,450,300,2700,1800,900
+2023-03-02,Mendoza,Hogar,Aspiradora,5,150,100,750,500,250
+2023-03-03,Salta,Moda,Zapatillas,3,80,50,240,150,90
+2023-03-04,Ushuaia,Hogar,Aspiradora,2,150,100,300,200,100
+2023-03-05,Ciudad Autónoma de Buenos Aires,Electrodomésticos,Heladera,4,450,300,1800,1200,600
+2023-03-06,Ushuaia,Electrodomésticos,Heladera,6,450,300,2700,1800,900
+2023-03-07,Ushuaia,Tecnología,Smartphone,5,300,200,1500,1000,500
+2023-03-08,Salta,Juguetería,Juego de mesa,3,50,30,150,90,60
+2023-03-09,Ciudad Autónoma de Buenos Aires,Hogar,Aspiradora,2,150,100,300,200,100
+2023-03-10,Ushuaia,Electrodomésticos,Heladera,4,450,300,1800,1200,600
+2023-03-11,Mendoza,Electrodomésticos,Heladera,6,450,300,2700,1800,900
+2023-03-12,Mendoza,Electrodomésticos,Heladera,5,450,300,2250,1500,750
+2023-03-13,Salta,Hogar,Aspiradora,3,150,100,450,300,150
+2023-03-14,Salta,Juguetería,Juego de mesa,2,50,30,100,60,40
+2023-03-15,Mendoza,Juguetería,Juego de mesa,4,50,30,200,120,80
+2023-03-16,Ciudad Autónoma de Buenos Aires,Juguetería,Juego de mesa,6,50,30,300,180,120
+2023-03-17,Ciudad Autónoma de Buenos Aires,Moda,Zapatillas,5,80,50,400,250,150
+2023-03-18,Mendoza,Moda,Zapatillas,3,80,50,240,150,90
+2023-03-19,Salta,Juguetería,Juego de mesa,2,50,30,100,60,40
+2023-03-20,Ciudad Autónoma de Buenos Aires,Electrodomésticos,Heladera,4,450,300,1800,1200,600
+2023-03-21,Ciudad Autónoma de Buenos Aires,Tecnología,Smartphone,6,300,200,1800,1200,600
+2023-03-22,Mendoza,Electrodomésticos,Heladera,5,450,300,2250,1500,750
+2023-03-23,Ciudad Autónoma de Buenos Aires,Electrodomésticos,Heladera,3,450,300,1350,900,450
+2023-03-24,Mendoza,Juguetería,Juego de mesa,2,50,30,100,60,40
+2023-03-25,Ushuaia,Hogar,Aspiradora,4,150,100,600,400,200
+2023-03-26,Mendoza,Tecnología,Smartphone,6,300,200,1800,1200,600
+2023-03-27,Mendoza,Moda,Zapatillas,5,80,50,400,250,150
+2023-03-28,Ushuaia,Moda,Zapatillas,3,80,50,240,150,90
+2023-03-29,Mendoza,Juguetería,Juego de mesa,2,50,30,100,60,40
+2023-03-30,Ushuaia,Electrodomésticos,Heladera,4,450,300,1800,1200,600
+2023-03-31,Salta,Tecnología,Smartphone,6,300,200,1800,1200,600
+2023-04-01,Mendoza,Electrodomésticos,Heladera,5,450,300,2250,1500,750
+2023-04-02,Mendoza,Juguetería,Juego de mesa,3,50,30,150,90,60
+2023-04-03,Salta,Electrodomésticos,Heladera,2,450,300,900,600,300
+2023-04-04,Ushuaia,Electrodomésticos,Heladera,4,450,300,1800,1200,600
+2023-04-05,Ciudad Autónoma de Buenos Aires,Hogar,Aspiradora,6,150,100,900,600,300
+2023-04-06,Ciudad Autónoma de Buenos Aires,Electrodomésticos,Heladera,5,450,300,2250,1500,750
+2023-04-07,Mendoza,Hogar,Aspiradora,3,150,100,450,300,150
+2023-04-08,Salta,Tecnología,Smartphone,2,300,200,600,400,200
+2023-04-09,Mendoza,Hogar,Aspiradora,4,150,100,600,400,200
+2023-04-10,Mendoza,Electrodomésticos,Heladera,6,450,300,2700,1800,900

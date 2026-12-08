@@ -1,0 +1,14 @@
+name,email,role,region
+Carla Herrera,carla.herrera@datadrive.com,Director General,Todas
+Gerente Norte,gerente_norte@datadrive.com,Gerente Regional,Norte
+Gerente Sur,gerente_sur@datadrive.com,Gerente Regional,Sur
+Gerente Este,gerente_este@datadrive.com,Gerente Regional,Este
+Gerente Oeste,gerente_oeste@datadrive.com,Gerente Regional,Oeste
+Lucía Sánchez,lucía.sánchez@datadrive.com,Vendedor,Norte
+Tomás Pérez,tomás.pérez@datadrive.com,Vendedor,Sur
+Agustín Sánchez,agustín.sánchez@datadrive.com,Vendedor,Este
+Lucía Díaz,lucía.díaz@datadrive.com,Vendedor,Oeste
+Mateo González,mateo.gonzález@datadrive.com,Vendedor,Norte
+Valentina Romero,valentina.romero@datadrive.com,Vendedor,Sur
+Tomás Sánchez,tomás.sánchez@datadrive.com,Vendedor,Este
+Tomás Sánchez,tomás.sánchez@datadrive.com,Vendedor,Oeste

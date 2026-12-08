@@ -1,0 +1,401 @@
+detalle_id,ticket_id,producto_id,cantidad,precio_unitario,cliente_id,fecha_venta,monto_total,nombre_producto,categoria,stock,nombre,region,segmento
+D-1,T-1151,P-25,3,21.48,C-41,2023-06-01,157.8,Delectus,Ropa,97,Victoriano Zabaleta Guerrero,Sur,Corporativo
+D-115,T-1151,P-21,4,83.91,C-41,2023-06-01,157.8,Ex,Electrónica,48,Victoriano Zabaleta Guerrero,Sur,Corporativo
+D-239,T-1000,P-21,3,45.75,C-41,2023-01-01,218.54,Ex,Electrónica,48,Victoriano Zabaleta Guerrero,Sur,Corporativo
+D-249,T-1151,P-20,4,62.47,C-41,2023-06-01,157.8,Quos,Juguetes,79,Victoriano Zabaleta Guerrero,Sur,Corporativo
+D-220,T-1189,P-20,2,12.28,C-41,2023-07-09,158.83,Quos,Juguetes,79,Victoriano Zabaleta Guerrero,Sur,Corporativo
+D-296,T-1151,P-7,2,64.05,C-41,2023-06-01,157.8,Corrupti,Electrónica,74,Victoriano Zabaleta Guerrero,Sur,Corporativo
+D-302,T-1151,P-28,4,56.7,C-41,2023-06-01,157.8,Architecto,Juguetes,86,Victoriano Zabaleta Guerrero,Sur,Corporativo
+D-204,T-1191,P-28,3,60.84,C-41,2023-07-11,453.75,Architecto,Juguetes,86,Victoriano Zabaleta Guerrero,Sur,Corporativo
+D-91,T-1103,P-30,2,90.96,C-41,2023-04-14,278.86,Sint,Hogar,80,Victoriano Zabaleta Guerrero,Sur,Corporativo
+D-193,T-1000,P-2,4,99.72,C-41,2023-01-01,218.54,Aliquam,Electrónica,27,Victoriano Zabaleta Guerrero,Sur,Corporativo
+D-304,T-1189,P-17,2,24.97,C-41,2023-07-09,158.83,Sapiente,Electrónica,46,Victoriano Zabaleta Guerrero,Sur,Corporativo
+D-77,T-1094,P-29,4,83.31,C-41,2023-04-05,396.94,Culpa,Hogar,34,Victoriano Zabaleta Guerrero,Sur,Corporativo
+D-17,T-1081,P-8,1,90.71,C-41,2023-03-23,330.48,Hic,Juguetes,62,Victoriano Zabaleta Guerrero,Sur,Corporativo
+D-8,T-1103,P-16,4,64.52,C-41,2023-04-14,278.86,Nobis,Hogar,68,Victoriano Zabaleta Guerrero,Sur,Corporativo
+D-104,T-1103,P-22,3,90.45,C-41,2023-04-14,278.86,Aliquam,Electrónica,65,Victoriano Zabaleta Guerrero,Sur,Corporativo
+D-55,T-1191,P-15,3,71.34,C-41,2023-07-11,453.75,Optio,Hogar,21,Victoriano Zabaleta Guerrero,Sur,Corporativo
+D-62,T-1191,P-3,3,84.76,C-41,2023-07-11,453.75,Magnam,Hogar,71,Victoriano Zabaleta Guerrero,Sur,Corporativo
+D-139,T-1189,P-26,1,65.03,C-41,2023-07-09,158.83,Ipsum,Electrónica,20,Victoriano Zabaleta Guerrero,Sur,Corporativo
+D-271,T-1094,P-10,2,12.02,C-41,2023-04-05,396.94,Illo,Juguetes,82,Victoriano Zabaleta Guerrero,Sur,Corporativo
+D-297,T-1191,P-23,1,69.85,C-41,2023-07-11,453.75,Dolores,Hogar,72,Victoriano Zabaleta Guerrero,Sur,Corporativo
+D-30,T-1127,P-25,2,93.64,C-30,2023-05-08,437.33,Delectus,Ropa,97,Noemí Paniagua Vizcaíno,Norte,Corporativo
+D-295,T-1100,P-20,1,63.77,C-30,2023-04-11,64.14,Quos,Juguetes,79,Noemí Paniagua Vizcaíno,Norte,Corporativo
+D-152,T-1100,P-28,1,94.09,C-30,2023-04-11,64.14,Architecto,Juguetes,86,Noemí Paniagua Vizcaíno,Norte,Corporativo
+D-228,T-1100,P-30,2,11.77,C-30,2023-04-11,64.14,Sint,Hogar,80,Noemí Paniagua Vizcaíno,Norte,Corporativo
+D-255,T-1160,P-17,1,44.17,C-30,2023-06-10,215.5,Sapiente,Electrónica,46,Noemí Paniagua Vizcaíno,Norte,Corporativo
+D-275,T-1080,P-17,4,33.21,C-30,2023-03-22,438.4,Sapiente,Electrónica,46,Noemí Paniagua Vizcaíno,Norte,Corporativo
+D-83,T-1160,P-8,2,83.49,C-30,2023-06-10,215.5,Hic,Juguetes,62,Noemí Paniagua Vizcaíno,Norte,Corporativo
+D-263,T-1160,P-8,3,95.36,C-30,2023-06-10,215.5,Hic,Juguetes,62,Noemí Paniagua Vizcaíno,Norte,Corporativo
+D-234,T-1179,P-8,3,18.95,C-30,2023-06-29,111.88,Hic,Juguetes,62,Noemí Paniagua Vizcaíno,Norte,Corporativo
+D-35,T-1127,P-18,1,26.83,C-30,2023-05-08,437.33,Dolore,Ropa,70,Noemí Paniagua Vizcaíno,Norte,Corporativo
+D-146,T-1179,P-18,1,73.65,C-30,2023-06-29,111.88,Dolore,Ropa,70,Noemí Paniagua Vizcaíno,Norte,Corporativo
+D-342,T-1179,P-18,2,92.56,C-30,2023-06-29,111.88,Dolore,Ropa,70,Noemí Paniagua Vizcaíno,Norte,Corporativo
+D-85,T-1127,P-22,4,43.92,C-30,2023-05-08,437.33,Aliquam,Electrónica,65,Noemí Paniagua Vizcaíno,Norte,Corporativo
+D-246,T-1127,P-3,1,28.71,C-30,2023-05-08,437.33,Magnam,Hogar,71,Noemí Paniagua Vizcaíno,Norte,Corporativo
+D-332,T-1127,P-3,4,71.96,C-30,2023-05-08,437.33,Magnam,Hogar,71,Noemí Paniagua Vizcaíno,Norte,Corporativo
+D-23,T-1160,P-3,1,45.81,C-30,2023-06-10,215.5,Magnam,Hogar,71,Noemí Paniagua Vizcaíno,Norte,Corporativo
+D-259,T-1100,P-12,3,46.85,C-30,2023-04-11,64.14,Iure,Juguetes,58,Noemí Paniagua Vizcaíno,Norte,Corporativo
+D-15,T-1127,P-26,1,35.66,C-30,2023-05-08,437.33,Ipsum,Electrónica,20,Noemí Paniagua Vizcaíno,Norte,Corporativo
+D-347,T-1056,P-10,2,58.77,C-30,2023-02-26,89.82,Illo,Juguetes,82,Noemí Paniagua Vizcaíno,Norte,Corporativo
+D-105,T-1160,P-14,1,80.97,C-30,2023-06-10,215.5,Delectus,Electrónica,77,Noemí Paniagua Vizcaíno,Norte,Corporativo
+D-119,T-1056,P-24,1,45.76,C-30,2023-02-26,89.82,Deserunt,Electrónica,55,Noemí Paniagua Vizcaíno,Norte,Corporativo
+D-28,T-1047,P-25,1,25.38,C-6,2023-02-17,284.03,Delectus,Ropa,97,Inmaculada Hervia-Murillo,Norte,Corporativo
+D-198,T-1047,P-28,2,28.89,C-6,2023-02-17,284.03,Architecto,Juguetes,86,Inmaculada Hervia-Murillo,Norte,Corporativo
+D-210,T-1075,P-28,2,46.07,C-6,2023-03-17,378.05,Architecto,Juguetes,86,Inmaculada Hervia-Murillo,Norte,Corporativo
+D-57,T-1060,P-17,1,63.61,C-6,2023-03-02,224.9,Sapiente,Electrónica,46,Inmaculada Hervia-Murillo,Norte,Corporativo
+D-322,T-1018,P-9,4,63.56,C-6,2023-01-19,244.38,Quam,Electrónica,88,Inmaculada Hervia-Murillo,Norte,Corporativo
+D-58,T-1047,P-15,2,52.44,C-6,2023-02-17,284.03,Optio,Hogar,21,Inmaculada Hervia-Murillo,Norte,Corporativo
+D-59,T-1146,P-4,2,47.07,C-6,2023-05-27,324.3,Impedit,Electrónica,46,Inmaculada Hervia-Murillo,Norte,Corporativo
+D-398,T-1018,P-4,4,94.52,C-6,2023-01-19,244.38,Impedit,Electrónica,46,Inmaculada Hervia-Murillo,Norte,Corporativo
+D-360,T-1075,P-4,2,73.5,C-6,2023-03-17,378.05,Impedit,Electrónica,46,Inmaculada Hervia-Murillo,Norte,Corporativo
+D-328,T-1075,P-14,4,19.59,C-6,2023-03-17,378.05,Delectus,Electrónica,77,Inmaculada Hervia-Murillo,Norte,Corporativo
+D-175,T-1146,P-24,2,50.7,C-6,2023-05-27,324.3,Deserunt,Electrónica,55,Inmaculada Hervia-Murillo,Norte,Corporativo
+D-391,T-1018,P-24,3,65.43,C-6,2023-01-19,244.38,Deserunt,Electrónica,55,Inmaculada Hervia-Murillo,Norte,Corporativo
+D-236,T-1146,P-13,2,75.0,C-6,2023-05-27,324.3,Expedita,Ropa,97,Inmaculada Hervia-Murillo,Norte,Corporativo
+D-327,T-1146,P-23,1,79.38,C-6,2023-05-27,324.3,Dolores,Hogar,72,Inmaculada Hervia-Murillo,Norte,Corporativo
+D-179,T-1018,P-23,4,25.87,C-6,2023-01-19,244.38,Dolores,Hogar,72,Inmaculada Hervia-Murillo,Norte,Corporativo
+D-45,T-1050,P-25,3,53.3,C-23,2023-02-20,486.31,Delectus,Ropa,97,Guillermo Sales Peñas,Sur,Corporativo
+D-319,T-1085,P-25,2,29.34,C-23,2023-03-27,196.33,Delectus,Ropa,97,Guillermo Sales Peñas,Sur,Corporativo
+D-135,T-1050,P-28,2,95.26,C-23,2023-02-20,486.31,Architecto,Juguetes,86,Guillermo Sales Peñas,Sur,Corporativo
+D-383,T-1085,P-30,4,75.23,C-23,2023-03-27,196.33,Sint,Hogar,80,Guillermo Sales Peñas,Sur,Corporativo
+D-168,T-1051,P-30,1,40.01,C-23,2023-02-21,398.81,Sint,Hogar,80,Guillermo Sales Peñas,Sur,Corporativo
+D-144,T-1085,P-2,3,72.7,C-23,2023-03-27,196.33,Aliquam,Electrónica,27,Guillermo Sales Peñas,Sur,Corporativo
+D-214,T-1085,P-29,3,87.56,C-23,2023-03-27,196.33,Culpa,Hogar,34,Guillermo Sales Peñas,Sur,Corporativo
+D-333,T-1051,P-29,3,49.13,C-23,2023-02-21,398.81,Culpa,Hogar,34,Guillermo Sales Peñas,Sur,Corporativo
+D-134,T-1085,P-8,1,51.58,C-23,2023-03-27,196.33,Hic,Juguetes,62,Guillermo Sales Peñas,Sur,Corporativo
+D-97,T-1085,P-26,4,94.58,C-23,2023-03-27,196.33,Ipsum,Electrónica,20,Guillermo Sales Peñas,Sur,Corporativo
+D-151,T-1187,P-25,1,76.28,C-33,2023-07-07,299.84,Delectus,Ropa,97,Rosario Leiva Bejarano,Sur,Minorista
+D-207,T-1021,P-20,3,50.8,C-33,2023-01-22,112.77,Quos,Juguetes,79,Rosario Leiva Bejarano,Sur,Minorista
+D-79,T-1187,P-28,2,57.08,C-33,2023-07-07,299.84,Architecto,Juguetes,86,Rosario Leiva Bejarano,Sur,Minorista
+D-384,T-1144,P-11,1,15.88,C-33,2023-05-25,178.18,Nisi,Juguetes,24,Rosario Leiva Bejarano,Sur,Minorista
+D-364,T-1144,P-29,3,92.39,C-33,2023-05-25,178.18,Culpa,Hogar,34,Rosario Leiva Bejarano,Sur,Minorista
+D-34,T-1144,P-16,1,79.25,C-33,2023-05-25,178.18,Nobis,Hogar,68,Rosario Leiva Bejarano,Sur,Minorista
+D-176,T-1144,P-26,1,30.21,C-33,2023-05-25,178.18,Ipsum,Electrónica,20,Rosario Leiva Bejarano,Sur,Minorista
+D-215,T-1184,P-19,2,95.15,C-33,2023-07-04,166.07,Voluptas,Ropa,52,Rosario Leiva Bejarano,Sur,Minorista
+D-41,T-1021,P-14,3,64.96,C-33,2023-01-22,112.77,Delectus,Electrónica,77,Rosario Leiva Bejarano,Sur,Minorista
+D-244,T-1079,P-25,2,11.17,C-18,2023-03-21,102.14,Delectus,Ropa,97,Julie Villegas Gibert,Norte,Online
+D-274,T-1034,P-21,4,67.01,C-18,2023-02-04,484.53,Ex,Electrónica,48,Julie Villegas Gibert,Norte,Online
+D-184,T-1116,P-7,3,62.25,C-18,2023-04-27,411.65,Corrupti,Electrónica,74,Julie Villegas Gibert,Norte,Online
+D-158,T-1102,P-7,3,21.22,C-18,2023-04-13,191.46,Corrupti,Electrónica,74,Julie Villegas Gibert,Norte,Online
+D-199,T-1088,P-17,2,90.82,C-18,2023-03-30,449.25,Sapiente,Electrónica,46,Julie Villegas Gibert,Norte,Online
+D-61,T-1034,P-8,4,93.66,C-18,2023-02-04,484.53,Hic,Juguetes,62,Julie Villegas Gibert,Norte,Online
+D-337,T-1116,P-18,2,72.52,C-18,2023-04-27,411.65,Dolore,Ropa,70,Julie Villegas Gibert,Norte,Online
+D-157,T-1004,P-16,1,85.5,C-18,2023-01-05,120.21,Nobis,Hogar,68,Julie Villegas Gibert,Norte,Online
+D-375,T-1004,P-26,3,84.6,C-18,2023-01-05,120.21,Ipsum,Electrónica,20,Julie Villegas Gibert,Norte,Online
+D-351,T-1041,P-26,3,69.29,C-18,2023-02-11,272.83,Ipsum,Electrónica,20,Julie Villegas Gibert,Norte,Online
+D-200,T-1116,P-6,3,28.46,C-18,2023-04-27,411.65,Veritatis,Hogar,57,Julie Villegas Gibert,Norte,Online
+D-65,T-1171,P-19,4,75.78,C-18,2023-06-21,57.46,Voluptas,Ropa,52,Julie Villegas Gibert,Norte,Online
+D-68,T-1116,P-19,4,15.98,C-18,2023-04-27,411.65,Voluptas,Ropa,52,Julie Villegas Gibert,Norte,Online
+D-362,T-1073,P-25,2,26.25,C-50,2023-03-15,416.96,Delectus,Ropa,97,Octavia Llobet Vilar,Norte,Minorista
+D-335,T-1110,P-29,3,83.72,C-50,2023-04-21,180.39,Culpa,Hogar,34,Octavia Llobet Vilar,Norte,Minorista
+D-54,T-1110,P-12,3,32.92,C-50,2023-04-21,180.39,Iure,Juguetes,58,Octavia Llobet Vilar,Norte,Minorista
+D-121,T-1172,P-26,3,23.49,C-50,2023-06-22,280.44,Ipsum,Electrónica,20,Octavia Llobet Vilar,Norte,Minorista
+D-16,T-1109,P-10,3,25.6,C-50,2023-04-20,84.64,Illo,Juguetes,82,Octavia Llobet Vilar,Norte,Minorista
+D-265,T-1073,P-10,1,22.61,C-50,2023-03-15,416.96,Illo,Juguetes,82,Octavia Llobet Vilar,Norte,Minorista
+D-114,T-1152,P-21,2,40.79,C-11,2023-06-02,115.2,Ex,Electrónica,48,Berta Ángel-Granados,Norte,Minorista
+D-301,T-1095,P-21,1,44.48,C-11,2023-04-06,272.21,Ex,Electrónica,48,Berta Ángel-Granados,Norte,Minorista
+D-136,T-1152,P-30,3,23.8,C-11,2023-06-02,115.2,Sint,Hogar,80,Berta Ángel-Granados,Norte,Minorista
+D-43,T-1037,P-30,1,62.31,C-11,2023-02-07,93.95,Sint,Hogar,80,Berta Ángel-Granados,Norte,Minorista
+D-226,T-1099,P-17,3,30.8,C-11,2023-04-10,98.55,Sapiente,Electrónica,46,Berta Ángel-Granados,Norte,Minorista
+D-9,T-1083,P-1,4,31.35,C-11,2023-03-25,78.6,Dolores,Juguetes,77,Berta Ángel-Granados,Norte,Minorista
+D-317,T-1083,P-1,3,94.31,C-11,2023-03-25,78.6,Dolores,Juguetes,77,Berta Ángel-Granados,Norte,Minorista
+D-330,T-1198,P-1,3,75.54,C-11,2023-07-18,449.19,Dolores,Juguetes,77,Berta Ángel-Granados,Norte,Minorista
+D-195,T-1095,P-16,2,63.58,C-11,2023-04-06,272.21,Nobis,Hogar,68,Berta Ángel-Granados,Norte,Minorista
+D-238,T-1095,P-22,2,84.72,C-11,2023-04-06,272.21,Aliquam,Electrónica,65,Berta Ángel-Granados,Norte,Minorista
+D-248,T-1083,P-15,1,26.33,C-11,2023-03-25,78.6,Optio,Hogar,21,Berta Ángel-Granados,Norte,Minorista
+D-213,T-1178,P-4,3,26.37,C-11,2023-06-28,471.53,Impedit,Electrónica,46,Berta Ángel-Granados,Norte,Minorista
+D-12,T-1152,P-12,3,32.14,C-11,2023-06-02,115.2,Iure,Juguetes,58,Berta Ángel-Granados,Norte,Minorista
+D-324,T-1099,P-24,1,54.67,C-11,2023-04-10,98.55,Deserunt,Electrónica,55,Berta Ángel-Granados,Norte,Minorista
+D-257,T-1178,P-5,1,34.13,C-11,2023-06-28,471.53,Dolorem,Electrónica,34,Berta Ángel-Granados,Norte,Minorista
+D-232,T-1099,P-23,1,68.75,C-11,2023-04-10,98.55,Dolores,Hogar,72,Berta Ángel-Granados,Norte,Minorista
+D-321,T-1186,P-21,3,33.6,C-12,2023-07-06,417.75,Ex,Electrónica,48,Eloísa Estévez Lopez,Sur,Minorista
+D-38,T-1186,P-17,4,55.68,C-12,2023-07-06,417.75,Sapiente,Electrónica,46,Eloísa Estévez Lopez,Sur,Minorista
+D-53,T-1027,P-21,2,82.89,C-42,2023-01-28,281.41,Ex,Electrónica,48,Valero Palomo Bauzà,Norte,Online
+D-92,T-1173,P-29,3,44.55,C-42,2023-06-23,151.92,Culpa,Hogar,34,Valero Palomo Bauzà,Norte,Online
+D-253,T-1123,P-18,2,40.76,C-42,2023-05-04,99.52,Dolore,Ropa,70,Valero Palomo Bauzà,Norte,Online
+D-180,T-1091,P-16,2,54.85,C-42,2023-04-02,370.96,Nobis,Hogar,68,Valero Palomo Bauzà,Norte,Online
+D-331,T-1027,P-4,1,54.59,C-42,2023-01-28,281.41,Impedit,Electrónica,46,Valero Palomo Bauzà,Norte,Online
+D-71,T-1123,P-3,4,85.76,C-42,2023-05-04,99.52,Magnam,Hogar,71,Valero Palomo Bauzà,Norte,Online
+D-172,T-1123,P-10,1,41.17,C-42,2023-05-04,99.52,Illo,Juguetes,82,Valero Palomo Bauzà,Norte,Online
+D-366,T-1173,P-14,4,72.77,C-42,2023-06-23,151.92,Delectus,Electrónica,77,Valero Palomo Bauzà,Norte,Online
+D-100,T-1126,P-14,4,22.53,C-42,2023-05-07,418.11,Delectus,Electrónica,77,Valero Palomo Bauzà,Norte,Online
+D-187,T-1126,P-24,2,69.72,C-42,2023-05-07,418.11,Deserunt,Electrónica,55,Valero Palomo Bauzà,Norte,Online
+D-129,T-1091,P-5,1,41.11,C-42,2023-04-02,370.96,Dolorem,Electrónica,34,Valero Palomo Bauzà,Norte,Online
+D-145,T-1048,P-21,1,93.02,C-25,2023-02-18,296.02,Ex,Electrónica,48,Ágata Casares Lobo,Norte,Corporativo
+D-42,T-1157,P-7,4,35.98,C-25,2023-06-07,392.73,Corrupti,Electrónica,74,Ágata Casares Lobo,Norte,Corporativo
+D-390,T-1158,P-28,2,89.74,C-25,2023-06-08,156.94,Architecto,Juguetes,86,Ágata Casares Lobo,Norte,Corporativo
+D-63,T-1048,P-11,1,96.85,C-25,2023-02-18,296.02,Nisi,Juguetes,24,Ágata Casares Lobo,Norte,Corporativo
+D-117,T-1059,P-2,2,86.18,C-25,2023-03-01,196.4,Aliquam,Electrónica,27,Ágata Casares Lobo,Norte,Corporativo
+D-66,T-1157,P-18,2,94.45,C-25,2023-06-07,392.73,Dolore,Ropa,70,Ágata Casares Lobo,Norte,Corporativo
+D-155,T-1059,P-14,2,20.19,C-25,2023-03-01,196.4,Delectus,Electrónica,77,Ágata Casares Lobo,Norte,Corporativo
+D-174,T-1157,P-23,4,76.38,C-25,2023-06-07,392.73,Dolores,Hogar,72,Ágata Casares Lobo,Norte,Corporativo
+D-73,T-1023,P-21,4,81.57,C-2,2023-01-24,214.86,Ex,Electrónica,48,Prudencia del Marín,Oeste,Minorista
+D-243,T-1023,P-30,4,90.67,C-2,2023-01-24,214.86,Sint,Hogar,80,Prudencia del Marín,Oeste,Minorista
+D-86,T-1017,P-16,1,51.64,C-2,2023-01-18,286.14,Nobis,Hogar,68,Prudencia del Marín,Oeste,Minorista
+D-93,T-1023,P-19,1,58.92,C-2,2023-01-24,214.86,Voluptas,Ropa,52,Prudencia del Marín,Oeste,Minorista
+D-312,T-1104,P-21,2,74.71,C-45,2023-04-15,458.4,Ex,Electrónica,48,Ariel Manuel Abril,Oeste,Minorista
+D-216,T-1028,P-8,4,43.6,C-45,2023-01-29,316.59,Hic,Juguetes,62,Ariel Manuel Abril,Oeste,Minorista
+D-276,T-1089,P-1,4,22.54,C-45,2023-03-31,262.5,Dolores,Juguetes,77,Ariel Manuel Abril,Oeste,Minorista
+D-109,T-1038,P-15,4,76.96,C-45,2023-02-08,357.9,Optio,Hogar,21,Ariel Manuel Abril,Oeste,Minorista
+D-283,T-1104,P-4,1,92.29,C-45,2023-04-15,458.4,Impedit,Electrónica,46,Ariel Manuel Abril,Oeste,Minorista
+D-268,T-1028,P-27,4,90.51,C-45,2023-01-29,316.59,Delectus,Hogar,71,Ariel Manuel Abril,Oeste,Minorista
+D-348,T-1038,P-12,3,88.57,C-45,2023-02-08,357.9,Iure,Juguetes,58,Ariel Manuel Abril,Oeste,Minorista
+D-376,T-1028,P-26,2,13.33,C-45,2023-01-29,316.59,Ipsum,Electrónica,20,Ariel Manuel Abril,Oeste,Minorista
+D-183,T-1089,P-10,4,42.62,C-45,2023-03-31,262.5,Illo,Juguetes,82,Ariel Manuel Abril,Oeste,Minorista
+D-280,T-1089,P-10,4,25.45,C-45,2023-03-31,262.5,Illo,Juguetes,82,Ariel Manuel Abril,Oeste,Minorista
+D-225,T-1038,P-19,3,29.98,C-45,2023-02-08,357.9,Voluptas,Ropa,52,Ariel Manuel Abril,Oeste,Minorista
+D-399,T-1038,P-13,1,81.89,C-45,2023-02-08,357.9,Expedita,Ropa,97,Ariel Manuel Abril,Oeste,Minorista
+D-397,T-1089,P-23,4,57.6,C-45,2023-03-31,262.5,Dolores,Hogar,72,Ariel Manuel Abril,Oeste,Minorista
+D-6,T-1163,P-20,2,42.05,C-36,2023-06-13,291.1,Quos,Juguetes,79,Cebrián Lopez Aroca,Este,Corporativo
+D-87,T-1024,P-7,1,37.12,C-36,2023-01-25,255.23,Corrupti,Electrónica,74,Cebrián Lopez Aroca,Este,Corporativo
+D-185,T-1061,P-2,2,66.9,C-36,2023-03-03,172.11,Aliquam,Electrónica,27,Cebrián Lopez Aroca,Este,Corporativo
+D-316,T-1061,P-2,2,69.73,C-36,2023-03-03,172.11,Aliquam,Electrónica,27,Cebrián Lopez Aroca,Este,Corporativo
+D-293,T-1163,P-9,4,91.0,C-36,2023-06-13,291.1,Quam,Electrónica,88,Cebrián Lopez Aroca,Este,Corporativo
+D-291,T-1163,P-18,1,10.99,C-36,2023-06-13,291.1,Dolore,Ropa,70,Cebrián Lopez Aroca,Este,Corporativo
+D-341,T-1024,P-19,3,18.24,C-36,2023-01-25,255.23,Voluptas,Ropa,52,Cebrián Lopez Aroca,Este,Corporativo
+D-173,T-1105,P-14,1,41.23,C-36,2023-04-16,162.18,Delectus,Electrónica,77,Cebrián Lopez Aroca,Este,Corporativo
+D-40,T-1118,P-20,1,20.34,C-14,2023-04-29,451.65,Quos,Juguetes,79,Heriberto Adalberto Quirós Río,Este,Minorista
+D-122,T-1019,P-28,4,30.63,C-14,2023-01-20,181.05,Architecto,Juguetes,86,Heriberto Adalberto Quirós Río,Este,Minorista
+D-267,T-1043,P-15,3,53.87,C-14,2023-02-13,459.19,Optio,Hogar,21,Heriberto Adalberto Quirós Río,Este,Minorista
+D-343,T-1122,P-5,4,22.31,C-14,2023-05-03,193.1,Dolorem,Electrónica,34,Heriberto Adalberto Quirós Río,Este,Minorista
+D-272,T-1045,P-20,4,34.18,C-22,2023-02-15,348.14,Quos,Juguetes,79,Loida Alberto Salazar,Oeste,Online
+D-67,T-1045,P-8,4,26.31,C-22,2023-02-15,348.14,Hic,Juguetes,62,Loida Alberto Salazar,Oeste,Online
+D-75,T-1045,P-8,4,24.73,C-22,2023-02-15,348.14,Hic,Juguetes,62,Loida Alberto Salazar,Oeste,Online
+D-96,T-1174,P-8,1,20.52,C-22,2023-06-24,340.33,Hic,Juguetes,62,Loida Alberto Salazar,Oeste,Online
+D-218,T-1046,P-20,2,67.96,C-7,2023-02-16,190.27,Quos,Juguetes,79,Íngrid Arcos Sobrino,Este,Online
+D-230,T-1009,P-7,1,81.99,C-7,2023-01-10,368.63,Corrupti,Electrónica,74,Íngrid Arcos Sobrino,Este,Online
+D-256,T-1188,P-9,2,63.13,C-7,2023-07-08,288.34,Quam,Electrónica,88,Íngrid Arcos Sobrino,Este,Online
+D-326,T-1188,P-18,4,40.08,C-7,2023-07-08,288.34,Dolore,Ropa,70,Íngrid Arcos Sobrino,Este,Online
+D-113,T-1049,P-22,2,88.91,C-7,2023-02-19,133.18,Aliquam,Electrónica,65,Íngrid Arcos Sobrino,Este,Online
+D-203,T-1188,P-3,4,52.49,C-7,2023-07-08,288.34,Magnam,Hogar,71,Íngrid Arcos Sobrino,Este,Online
+D-392,T-1188,P-26,4,30.97,C-7,2023-07-08,288.34,Ipsum,Electrónica,20,Íngrid Arcos Sobrino,Este,Online
+D-21,T-1188,P-19,3,98.41,C-7,2023-07-08,288.34,Voluptas,Ropa,52,Íngrid Arcos Sobrino,Este,Online
+D-164,T-1046,P-13,3,14.93,C-7,2023-02-16,190.27,Expedita,Ropa,97,Íngrid Arcos Sobrino,Este,Online
+D-367,T-1140,P-20,1,36.76,C-26,2023-05-21,483.1,Quos,Juguetes,79,Beatriz Valencia Oller,Sur,Online
+D-400,T-1125,P-28,4,99.81,C-26,2023-05-06,242.2,Architecto,Juguetes,86,Beatriz Valencia Oller,Sur,Online
+D-2,T-1115,P-30,1,35.54,C-26,2023-04-26,442.16,Sint,Hogar,80,Beatriz Valencia Oller,Sur,Online
+D-80,T-1115,P-11,4,42.29,C-26,2023-04-26,442.16,Nisi,Juguetes,24,Beatriz Valencia Oller,Sur,Online
+D-162,T-1115,P-2,2,63.21,C-26,2023-04-26,442.16,Aliquam,Electrónica,27,Beatriz Valencia Oller,Sur,Online
+D-196,T-1125,P-17,4,16.04,C-26,2023-05-06,242.2,Sapiente,Electrónica,46,Beatriz Valencia Oller,Sur,Online
+D-269,T-1140,P-18,3,81.99,C-26,2023-05-21,483.1,Dolore,Ropa,70,Beatriz Valencia Oller,Sur,Online
+D-320,T-1140,P-5,3,12.81,C-26,2023-05-21,483.1,Dolorem,Electrónica,34,Beatriz Valencia Oller,Sur,Online
+D-299,T-1098,P-7,1,92.3,C-16,2023-04-09,61.44,Corrupti,Electrónica,74,Águeda Chita Mesa Padilla,Norte,Corporativo
+D-11,T-1098,P-30,1,23.76,C-16,2023-04-09,61.44,Sint,Hogar,80,Águeda Chita Mesa Padilla,Norte,Corporativo
+D-78,T-1098,P-2,4,69.87,C-16,2023-04-09,61.44,Aliquam,Electrónica,27,Águeda Chita Mesa Padilla,Norte,Corporativo
+D-112,T-1098,P-2,1,78.62,C-16,2023-04-09,61.44,Aliquam,Electrónica,27,Águeda Chita Mesa Padilla,Norte,Corporativo
+D-69,T-1005,P-8,4,76.7,C-16,2023-01-06,120.2,Hic,Juguetes,62,Águeda Chita Mesa Padilla,Norte,Corporativo
+D-70,T-1098,P-1,2,61.7,C-16,2023-04-09,61.44,Dolores,Juguetes,77,Águeda Chita Mesa Padilla,Norte,Corporativo
+D-165,T-1098,P-1,1,40.17,C-16,2023-04-09,61.44,Dolores,Juguetes,77,Águeda Chita Mesa Padilla,Norte,Corporativo
+D-311,T-1098,P-3,1,42.01,C-16,2023-04-09,61.44,Magnam,Hogar,71,Águeda Chita Mesa Padilla,Norte,Corporativo
+D-339,T-1098,P-27,2,63.12,C-16,2023-04-09,61.44,Delectus,Hogar,71,Águeda Chita Mesa Padilla,Norte,Corporativo
+D-387,T-1131,P-14,3,81.17,C-16,2023-05-12,149.95,Delectus,Electrónica,77,Águeda Chita Mesa Padilla,Norte,Corporativo
+D-160,T-1005,P-13,1,88.29,C-16,2023-01-06,120.2,Expedita,Ropa,97,Águeda Chita Mesa Padilla,Norte,Corporativo
+D-254,T-1032,P-7,2,33.35,C-29,2023-02-02,79.27,Corrupti,Electrónica,74,Rosaura del Jurado,Norte,Corporativo
+D-227,T-1032,P-11,3,70.47,C-29,2023-02-02,79.27,Nisi,Juguetes,24,Rosaura del Jurado,Norte,Corporativo
+D-25,T-1032,P-16,4,87.9,C-29,2023-02-02,79.27,Nobis,Hogar,68,Rosaura del Jurado,Norte,Corporativo
+D-36,T-1032,P-6,3,39.13,C-29,2023-02-02,79.27,Veritatis,Hogar,57,Rosaura del Jurado,Norte,Corporativo
+D-126,T-1141,P-7,2,72.46,C-24,2023-05-22,163.3,Corrupti,Electrónica,74,Candelaria Pedrero Amor,Norte,Online
+D-354,T-1141,P-29,3,32.47,C-24,2023-05-22,163.3,Culpa,Hogar,34,Candelaria Pedrero Amor,Norte,Online
+D-56,T-1196,P-29,1,78.42,C-24,2023-07-16,376.68,Culpa,Hogar,34,Candelaria Pedrero Amor,Norte,Online
+D-221,T-1196,P-3,2,24.05,C-24,2023-07-16,376.68,Magnam,Hogar,71,Candelaria Pedrero Amor,Norte,Online
+D-26,T-1141,P-27,1,83.54,C-24,2023-05-22,163.3,Delectus,Hogar,71,Candelaria Pedrero Amor,Norte,Online
+D-131,T-1065,P-6,1,91.76,C-24,2023-03-07,294.21,Veritatis,Hogar,57,Candelaria Pedrero Amor,Norte,Online
+D-224,T-1084,P-19,3,12.44,C-24,2023-03-26,189.94,Voluptas,Ropa,52,Candelaria Pedrero Amor,Norte,Online
+D-379,T-1082,P-14,4,20.85,C-24,2023-03-24,198.9,Delectus,Electrónica,77,Candelaria Pedrero Amor,Norte,Online
+D-334,T-1082,P-23,3,32.18,C-24,2023-03-24,198.9,Dolores,Hogar,72,Candelaria Pedrero Amor,Norte,Online
+D-48,T-1026,P-7,1,40.29,C-46,2023-01-27,139.85,Corrupti,Electrónica,74,Cecilio Osorio Rozas,Este,Minorista
+D-338,T-1068,P-2,2,34.49,C-46,2023-03-10,83.55,Aliquam,Electrónica,27,Cecilio Osorio Rozas,Este,Minorista
+D-372,T-1026,P-8,3,87.58,C-46,2023-01-27,139.85,Hic,Juguetes,62,Cecilio Osorio Rozas,Este,Minorista
+D-231,T-1068,P-22,2,26.07,C-46,2023-03-10,83.55,Aliquam,Electrónica,65,Cecilio Osorio Rozas,Este,Minorista
+D-206,T-1068,P-3,3,79.8,C-46,2023-03-10,83.55,Magnam,Hogar,71,Cecilio Osorio Rozas,Este,Minorista
+D-240,T-1068,P-10,1,70.13,C-46,2023-03-10,83.55,Illo,Juguetes,82,Cecilio Osorio Rozas,Este,Minorista
+D-217,T-1068,P-19,4,34.37,C-46,2023-03-10,83.55,Voluptas,Ropa,52,Cecilio Osorio Rozas,Este,Minorista
+D-49,T-1026,P-23,2,22.1,C-46,2023-01-27,139.85,Dolores,Hogar,72,Cecilio Osorio Rozas,Este,Minorista
+D-101,T-1154,P-7,1,81.46,C-28,2023-06-04,493.54,Corrupti,Electrónica,74,Delia Elisa Río Criado,Este,Corporativo
+D-371,T-1177,P-30,2,52.68,C-28,2023-06-27,224.03,Sint,Hogar,80,Delia Elisa Río Criado,Este,Corporativo
+D-242,T-1015,P-11,1,36.38,C-28,2023-01-16,132.53,Nisi,Juguetes,24,Delia Elisa Río Criado,Este,Corporativo
+D-202,T-1015,P-17,1,13.29,C-28,2023-01-16,132.53,Sapiente,Electrónica,46,Delia Elisa Río Criado,Este,Corporativo
+D-251,T-1177,P-4,4,90.34,C-28,2023-06-27,224.03,Impedit,Electrónica,46,Delia Elisa Río Criado,Este,Corporativo
+D-125,T-1143,P-7,1,67.7,C-9,2023-05-24,185.4,Corrupti,Electrónica,74,Brunilda de Posada,Norte,Online
+D-346,T-1143,P-2,2,26.66,C-9,2023-05-24,185.4,Aliquam,Electrónica,27,Brunilda de Posada,Norte,Online
+D-124,T-1007,P-8,2,74.8,C-9,2023-01-08,439.78,Hic,Juguetes,62,Brunilda de Posada,Norte,Online
+D-153,T-1007,P-8,3,93.3,C-9,2023-01-08,439.78,Hic,Juguetes,62,Brunilda de Posada,Norte,Online
+D-277,T-1007,P-22,4,85.14,C-9,2023-01-08,439.78,Aliquam,Electrónica,65,Brunilda de Posada,Norte,Online
+D-169,T-1143,P-26,2,45.84,C-9,2023-05-24,185.4,Ipsum,Electrónica,20,Brunilda de Posada,Norte,Online
+D-222,T-1143,P-14,2,74.44,C-9,2023-05-24,185.4,Delectus,Electrónica,77,Brunilda de Posada,Norte,Online
+D-336,T-1143,P-5,4,81.95,C-9,2023-05-24,185.4,Dolorem,Electrónica,34,Brunilda de Posada,Norte,Online
+D-212,T-1143,P-13,3,23.97,C-9,2023-05-24,185.4,Expedita,Ropa,97,Brunilda de Posada,Norte,Online
+D-47,T-1007,P-23,4,14.66,C-9,2023-01-08,439.78,Dolores,Hogar,72,Brunilda de Posada,Norte,Online
+D-182,T-1182,P-7,3,92.34,C-47,2023-07-02,466.11,Corrupti,Electrónica,74,Felipa Cid Estrada,Sur,Minorista
+D-308,T-1182,P-30,2,32.08,C-47,2023-07-02,466.11,Sint,Hogar,80,Felipa Cid Estrada,Sur,Minorista
+D-353,T-1166,P-2,3,86.43,C-47,2023-06-16,194.35,Aliquam,Electrónica,27,Felipa Cid Estrada,Sur,Minorista
+D-394,T-1181,P-9,2,88.31,C-47,2023-07-01,101.06,Quam,Electrónica,88,Felipa Cid Estrada,Sur,Minorista
+D-395,T-1166,P-6,2,11.91,C-47,2023-06-16,194.35,Veritatis,Hogar,57,Felipa Cid Estrada,Sur,Minorista
+D-130,T-1097,P-14,3,26.34,C-47,2023-04-08,242.39,Delectus,Electrónica,77,Felipa Cid Estrada,Sur,Minorista
+D-46,T-1181,P-24,3,57.93,C-47,2023-07-01,101.06,Deserunt,Electrónica,55,Felipa Cid Estrada,Sur,Minorista
+D-356,T-1132,P-7,3,29.91,C-48,2023-05-13,103.94,Corrupti,Electrónica,74,Iván Bayón-Agustí,Norte,Corporativo
+D-370,T-1136,P-30,4,94.98,C-48,2023-05-17,283.46,Sint,Hogar,80,Iván Bayón-Agustí,Norte,Corporativo
+D-260,T-1011,P-29,3,59.68,C-48,2023-01-12,486.46,Culpa,Hogar,34,Iván Bayón-Agustí,Norte,Corporativo
+D-60,T-1003,P-8,3,41.4,C-48,2023-01-04,319.4,Hic,Juguetes,62,Iván Bayón-Agustí,Norte,Corporativo
+D-306,T-1011,P-9,1,17.45,C-48,2023-01-12,486.46,Quam,Electrónica,88,Iván Bayón-Agustí,Norte,Corporativo
+D-188,T-1136,P-18,2,26.02,C-48,2023-05-17,283.46,Dolore,Ropa,70,Iván Bayón-Agustí,Norte,Corporativo
+D-329,T-1008,P-18,1,16.76,C-48,2023-01-09,320.5,Dolore,Ropa,70,Iván Bayón-Agustí,Norte,Corporativo
+D-241,T-1003,P-15,1,28.45,C-48,2023-01-04,319.4,Optio,Hogar,21,Iván Bayón-Agustí,Norte,Corporativo
+D-106,T-1136,P-12,2,23.65,C-48,2023-05-17,283.46,Iure,Juguetes,58,Iván Bayón-Agustí,Norte,Corporativo
+D-361,T-1008,P-12,2,93.27,C-48,2023-01-09,320.5,Iure,Juguetes,58,Iván Bayón-Agustí,Norte,Corporativo
+D-270,T-1011,P-23,3,48.27,C-48,2023-01-12,486.46,Dolores,Hogar,72,Iván Bayón-Agustí,Norte,Corporativo
+D-39,T-1114,P-28,2,31.82,C-21,2023-04-25,335.03,Architecto,Juguetes,86,Alicia Toledo Ballesteros,Este,Online
+D-373,T-1121,P-28,1,86.01,C-21,2023-05-02,453.24,Architecto,Juguetes,86,Alicia Toledo Ballesteros,Este,Online
+D-192,T-1121,P-2,2,17.68,C-21,2023-05-02,453.24,Aliquam,Electrónica,27,Alicia Toledo Ballesteros,Este,Online
+D-161,T-1108,P-29,1,56.7,C-21,2023-04-19,152.96,Culpa,Hogar,34,Alicia Toledo Ballesteros,Este,Online
+D-349,T-1108,P-29,4,75.9,C-21,2023-04-19,152.96,Culpa,Hogar,34,Alicia Toledo Ballesteros,Este,Online
+D-127,T-1114,P-18,4,58.85,C-21,2023-04-25,335.03,Dolore,Ropa,70,Alicia Toledo Ballesteros,Este,Online
+D-44,T-1108,P-18,4,23.89,C-21,2023-04-19,152.96,Dolore,Ropa,70,Alicia Toledo Ballesteros,Este,Online
+D-282,T-1114,P-22,3,11.66,C-21,2023-04-25,335.03,Aliquam,Electrónica,65,Alicia Toledo Ballesteros,Este,Online
+D-355,T-1121,P-12,2,54.05,C-21,2023-05-02,453.24,Iure,Juguetes,58,Alicia Toledo Ballesteros,Este,Online
+D-381,T-1108,P-6,1,72.67,C-21,2023-04-19,152.96,Veritatis,Hogar,57,Alicia Toledo Ballesteros,Este,Online
+D-110,T-1169,P-28,1,13.02,C-35,2023-06-19,315.9,Architecto,Juguetes,86,Fermín Uribe-Pinto,Norte,Minorista
+D-309,T-1012,P-28,1,45.04,C-35,2023-01-13,424.6,Architecto,Juguetes,86,Fermín Uribe-Pinto,Norte,Minorista
+D-191,T-1057,P-11,3,47.32,C-35,2023-02-27,138.19,Nisi,Juguetes,24,Fermín Uribe-Pinto,Norte,Minorista
+D-284,T-1134,P-29,4,20.6,C-35,2023-05-15,474.31,Culpa,Hogar,34,Fermín Uribe-Pinto,Norte,Minorista
+D-286,T-1057,P-9,1,34.66,C-35,2023-02-27,138.19,Quam,Electrónica,88,Fermín Uribe-Pinto,Norte,Minorista
+D-5,T-1199,P-1,4,61.37,C-35,2023-07-19,400.94,Dolores,Juguetes,77,Fermín Uribe-Pinto,Norte,Minorista
+D-142,T-1057,P-18,1,93.89,C-35,2023-02-27,138.19,Dolore,Ropa,70,Fermín Uribe-Pinto,Norte,Minorista
+D-52,T-1096,P-22,1,39.01,C-35,2023-04-07,285.23,Aliquam,Electrónica,65,Fermín Uribe-Pinto,Norte,Minorista
+D-143,T-1057,P-4,3,60.86,C-35,2023-02-27,138.19,Impedit,Electrónica,46,Fermín Uribe-Pinto,Norte,Minorista
+D-116,T-1012,P-4,2,19.96,C-35,2023-01-13,424.6,Impedit,Electrónica,46,Fermín Uribe-Pinto,Norte,Minorista
+D-147,T-1169,P-27,4,23.73,C-35,2023-06-19,315.9,Delectus,Hogar,71,Fermín Uribe-Pinto,Norte,Minorista
+D-170,T-1012,P-26,1,58.37,C-35,2023-01-13,424.6,Ipsum,Electrónica,20,Fermín Uribe-Pinto,Norte,Minorista
+D-313,T-1029,P-14,1,36.74,C-35,2023-01-30,70.9,Delectus,Electrónica,77,Fermín Uribe-Pinto,Norte,Minorista
+D-32,T-1134,P-5,1,61.45,C-35,2023-05-15,474.31,Dolorem,Electrónica,34,Fermín Uribe-Pinto,Norte,Minorista
+D-89,T-1057,P-5,4,55.24,C-35,2023-02-27,138.19,Dolorem,Electrónica,34,Fermín Uribe-Pinto,Norte,Minorista
+D-181,T-1057,P-5,4,47.7,C-35,2023-02-27,138.19,Dolorem,Electrónica,34,Fermín Uribe-Pinto,Norte,Minorista
+D-369,T-1169,P-5,1,97.4,C-35,2023-06-19,315.9,Dolorem,Electrónica,34,Fermín Uribe-Pinto,Norte,Minorista
+D-118,T-1134,P-13,3,21.47,C-35,2023-05-15,474.31,Expedita,Ropa,97,Fermín Uribe-Pinto,Norte,Minorista
+D-51,T-1029,P-13,1,99.1,C-35,2023-01-30,70.9,Expedita,Ropa,97,Fermín Uribe-Pinto,Norte,Minorista
+D-352,T-1185,P-28,3,72.3,C-49,2023-07-05,346.99,Architecto,Juguetes,86,Armando Hervia Plaza,Oeste,Online
+D-258,T-1170,P-30,2,66.17,C-49,2023-06-20,354.9,Sint,Hogar,80,Armando Hervia Plaza,Oeste,Online
+D-386,T-1044,P-30,2,58.55,C-49,2023-02-14,166.45,Sint,Hogar,80,Armando Hervia Plaza,Oeste,Online
+D-29,T-1147,P-18,2,70.18,C-49,2023-05-28,276.21,Dolore,Ropa,70,Armando Hervia Plaza,Oeste,Online
+D-363,T-1185,P-18,3,61.12,C-49,2023-07-05,346.99,Dolore,Ropa,70,Armando Hervia Plaza,Oeste,Online
+D-305,T-1036,P-16,2,76.42,C-49,2023-02-06,187.08,Nobis,Hogar,68,Armando Hervia Plaza,Oeste,Online
+D-137,T-1185,P-3,3,62.76,C-49,2023-07-05,346.99,Magnam,Hogar,71,Armando Hervia Plaza,Oeste,Online
+D-237,T-1185,P-5,3,87.01,C-49,2023-07-05,346.99,Dolorem,Electrónica,34,Armando Hervia Plaza,Oeste,Online
+D-72,T-1036,P-23,4,22.58,C-49,2023-02-06,187.08,Dolores,Hogar,72,Armando Hervia Plaza,Oeste,Online
+D-140,T-1124,P-28,1,11.63,C-32,2023-05-05,152.57,Architecto,Juguetes,86,Pastora Reina Jove,Oeste,Minorista
+D-359,T-1145,P-22,1,13.55,C-32,2023-05-26,66.6,Aliquam,Electrónica,65,Pastora Reina Jove,Oeste,Minorista
+D-14,T-1145,P-27,3,26.79,C-32,2023-05-26,66.6,Delectus,Hogar,71,Pastora Reina Jove,Oeste,Minorista
+D-141,T-1149,P-28,2,88.49,C-8,2023-05-30,175.39,Architecto,Juguetes,86,Bernardita Sainz Ribes,Sur,Minorista
+D-245,T-1001,P-30,4,17.7,C-8,2023-01-02,477.82,Sint,Hogar,80,Bernardita Sainz Ribes,Sur,Minorista
+D-37,T-1175,P-9,1,48.29,C-8,2023-06-25,128.46,Quam,Electrónica,88,Bernardita Sainz Ribes,Sur,Minorista
+D-167,T-1167,P-9,2,10.42,C-8,2023-06-17,133.93,Quam,Electrónica,88,Bernardita Sainz Ribes,Sur,Minorista
+D-223,T-1175,P-22,2,69.3,C-8,2023-06-25,128.46,Aliquam,Electrónica,65,Bernardita Sainz Ribes,Sur,Minorista
+D-264,T-1167,P-12,3,78.72,C-8,2023-06-17,133.93,Iure,Juguetes,58,Bernardita Sainz Ribes,Sur,Minorista
+D-108,T-1175,P-14,3,32.36,C-8,2023-06-25,128.46,Delectus,Electrónica,77,Bernardita Sainz Ribes,Sur,Minorista
+D-368,T-1167,P-24,3,93.2,C-8,2023-06-17,133.93,Deserunt,Electrónica,55,Bernardita Sainz Ribes,Sur,Minorista
+D-159,T-1195,P-28,1,92.88,C-10,2023-07-15,207.14,Architecto,Juguetes,86,Narcisa Sobrino Rozas,Este,Online
+D-201,T-1128,P-2,1,27.16,C-10,2023-05-09,53.13,Aliquam,Electrónica,27,Narcisa Sobrino Rozas,Este,Online
+D-303,T-1150,P-9,2,14.23,C-10,2023-05-31,458.72,Quam,Electrónica,88,Narcisa Sobrino Rozas,Este,Online
+D-98,T-1150,P-16,1,66.49,C-10,2023-05-31,458.72,Nobis,Hogar,68,Narcisa Sobrino Rozas,Este,Online
+D-266,T-1042,P-6,3,88.16,C-10,2023-02-12,65.47,Veritatis,Hogar,57,Narcisa Sobrino Rozas,Este,Online
+D-107,T-1042,P-14,2,38.05,C-10,2023-02-12,65.47,Delectus,Electrónica,77,Narcisa Sobrino Rozas,Este,Online
+D-190,T-1128,P-24,3,23.38,C-10,2023-05-09,53.13,Deserunt,Electrónica,55,Narcisa Sobrino Rozas,Este,Online
+D-345,T-1150,P-5,1,50.14,C-10,2023-05-31,458.72,Dolorem,Electrónica,34,Narcisa Sobrino Rozas,Este,Online
+D-285,T-1195,P-5,2,61.89,C-10,2023-07-15,207.14,Dolorem,Electrónica,34,Narcisa Sobrino Rozas,Este,Online
+D-365,T-1006,P-28,3,13.06,C-15,2023-01-07,76.14,Architecto,Juguetes,86,Elba Gelabert Seco,Sur,Corporativo
+D-4,T-1112,P-30,2,68.13,C-15,2023-04-23,468.36,Sint,Hogar,80,Elba Gelabert Seco,Sur,Corporativo
+D-307,T-1112,P-29,2,64.28,C-15,2023-04-23,468.36,Culpa,Hogar,34,Elba Gelabert Seco,Sur,Corporativo
+D-315,T-1112,P-9,1,52.84,C-15,2023-04-23,468.36,Quam,Electrónica,88,Elba Gelabert Seco,Sur,Corporativo
+D-132,T-1031,P-9,2,62.51,C-15,2023-02-01,126.74,Quam,Electrónica,88,Elba Gelabert Seco,Sur,Corporativo
+D-95,T-1031,P-16,1,66.18,C-15,2023-02-01,126.74,Nobis,Hogar,68,Elba Gelabert Seco,Sur,Corporativo
+D-128,T-1142,P-15,3,32.66,C-15,2023-05-23,273.76,Optio,Hogar,21,Elba Gelabert Seco,Sur,Corporativo
+D-27,T-1020,P-3,2,33.21,C-15,2023-01-21,325.33,Magnam,Hogar,71,Elba Gelabert Seco,Sur,Corporativo
+D-50,T-1020,P-10,3,15.7,C-15,2023-01-21,325.33,Illo,Juguetes,82,Elba Gelabert Seco,Sur,Corporativo
+D-292,T-1020,P-5,2,22.32,C-15,2023-01-21,325.33,Dolorem,Electrónica,34,Elba Gelabert Seco,Sur,Corporativo
+D-150,T-1053,P-30,4,48.17,C-17,2023-02-23,452.67,Sint,Hogar,80,Martina Mayte Ferrández Ferrando,Sur,Minorista
+D-20,T-1162,P-29,1,46.94,C-17,2023-06-12,335.09,Culpa,Hogar,34,Martina Mayte Ferrández Ferrando,Sur,Minorista
+D-19,T-1053,P-8,2,57.21,C-17,2023-02-23,452.67,Hic,Juguetes,62,Martina Mayte Ferrández Ferrando,Sur,Minorista
+D-380,T-1135,P-1,1,16.93,C-17,2023-05-16,195.44,Dolores,Juguetes,77,Martina Mayte Ferrández Ferrando,Sur,Minorista
+D-88,T-1053,P-18,4,77.28,C-17,2023-02-23,452.67,Dolore,Ropa,70,Martina Mayte Ferrández Ferrando,Sur,Minorista
+D-357,T-1162,P-22,3,98.89,C-17,2023-06-12,335.09,Aliquam,Electrónica,65,Martina Mayte Ferrández Ferrando,Sur,Minorista
+D-102,T-1129,P-4,1,65.81,C-17,2023-05-10,279.84,Impedit,Electrónica,46,Martina Mayte Ferrández Ferrando,Sur,Minorista
+D-252,T-1162,P-3,1,83.57,C-17,2023-06-12,335.09,Magnam,Hogar,71,Martina Mayte Ferrández Ferrando,Sur,Minorista
+D-273,T-1129,P-26,4,58.75,C-17,2023-05-10,279.84,Ipsum,Electrónica,20,Martina Mayte Ferrández Ferrando,Sur,Minorista
+D-31,T-1135,P-5,4,60.11,C-17,2023-05-16,195.44,Dolorem,Electrónica,34,Martina Mayte Ferrández Ferrando,Sur,Minorista
+D-350,T-1180,P-30,3,82.59,C-1,2023-06-30,203.48,Sint,Hogar,80,Trinidad Raya Castellanos,Oeste,Online
+D-120,T-1035,P-11,1,81.76,C-1,2023-02-05,413.78,Nisi,Juguetes,24,Trinidad Raya Castellanos,Oeste,Online
+D-300,T-1035,P-22,1,47.69,C-1,2023-02-05,413.78,Aliquam,Electrónica,65,Trinidad Raya Castellanos,Oeste,Online
+D-76,T-1180,P-3,2,24.78,C-1,2023-06-30,203.48,Magnam,Hogar,71,Trinidad Raya Castellanos,Oeste,Online
+D-388,T-1035,P-26,1,38.69,C-1,2023-02-05,413.78,Ipsum,Electrónica,20,Trinidad Raya Castellanos,Oeste,Online
+D-377,T-1164,P-6,2,63.66,C-1,2023-06-14,90.63,Veritatis,Hogar,57,Trinidad Raya Castellanos,Oeste,Online
+D-197,T-1117,P-30,1,77.5,C-5,2023-04-28,133.96,Sint,Hogar,80,Ignacio Pi Morillo,Oeste,Minorista
+D-74,T-1092,P-2,1,28.15,C-5,2023-04-03,392.35,Aliquam,Electrónica,27,Ignacio Pi Morillo,Oeste,Minorista
+D-13,T-1092,P-29,1,24.46,C-5,2023-04-03,392.35,Culpa,Hogar,34,Ignacio Pi Morillo,Oeste,Minorista
+D-148,T-1069,P-1,3,61.87,C-5,2023-03-11,494.1,Dolores,Juguetes,77,Ignacio Pi Morillo,Oeste,Minorista
+D-389,T-1069,P-22,1,66.33,C-5,2023-03-11,494.1,Aliquam,Electrónica,65,Ignacio Pi Morillo,Oeste,Minorista
+D-289,T-1156,P-4,3,84.68,C-5,2023-06-06,352.46,Impedit,Electrónica,46,Ignacio Pi Morillo,Oeste,Minorista
+D-208,T-1092,P-3,1,57.2,C-5,2023-04-03,392.35,Magnam,Hogar,71,Ignacio Pi Morillo,Oeste,Minorista
+D-278,T-1092,P-27,1,98.6,C-5,2023-04-03,392.35,Delectus,Hogar,71,Ignacio Pi Morillo,Oeste,Minorista
+D-281,T-1161,P-30,3,34.51,C-34,2023-06-11,334.54,Sint,Hogar,80,Victorino de Mateo,Norte,Minorista
+D-7,T-1165,P-11,2,98.79,C-44,2023-06-15,425.89,Nisi,Juguetes,24,Diego Acero,Este,Online
+D-378,T-1165,P-29,2,30.7,C-44,2023-06-15,425.89,Culpa,Hogar,34,Diego Acero,Este,Online
+D-393,T-1107,P-8,3,12.2,C-44,2023-04-18,390.0,Hic,Juguetes,62,Diego Acero,Este,Online
+D-211,T-1153,P-8,2,60.37,C-44,2023-06-03,270.25,Hic,Juguetes,62,Diego Acero,Este,Online
+D-279,T-1153,P-18,3,57.31,C-44,2023-06-03,270.25,Dolore,Ropa,70,Diego Acero,Este,Online
+D-156,T-1107,P-16,3,98.64,C-44,2023-04-18,390.0,Nobis,Hogar,68,Diego Acero,Este,Online
+D-22,T-1168,P-3,4,20.08,C-44,2023-06-18,68.35,Magnam,Hogar,71,Diego Acero,Este,Online
+D-396,T-1090,P-26,3,88.72,C-44,2023-04-01,103.82,Ipsum,Electrónica,20,Diego Acero,Este,Online
+D-318,T-1111,P-11,4,75.93,C-4,2023-04-22,122.55,Nisi,Juguetes,24,José Mari Canals Núñez,Oeste,Corporativo
+D-10,T-1111,P-4,4,19.16,C-4,2023-04-22,122.55,Impedit,Electrónica,46,José Mari Canals Núñez,Oeste,Corporativo
+D-233,T-1033,P-11,4,31.44,C-38,2023-02-03,477.0,Nisi,Juguetes,24,Victor Jordán Quero,Este,Corporativo
+D-189,T-1139,P-2,2,96.5,C-38,2023-05-20,487.3,Aliquam,Electrónica,27,Victor Jordán Quero,Este,Corporativo
+D-235,T-1137,P-9,4,31.89,C-38,2023-05-18,366.36,Quam,Electrónica,88,Victor Jordán Quero,Este,Corporativo
+D-325,T-1139,P-15,2,63.72,C-38,2023-05-20,487.3,Optio,Hogar,21,Victor Jordán Quero,Este,Corporativo
+D-149,T-1014,P-3,2,64.6,C-38,2023-01-15,131.82,Magnam,Hogar,71,Victor Jordán Quero,Este,Corporativo
+D-340,T-1139,P-12,4,42.49,C-38,2023-05-20,487.3,Iure,Juguetes,58,Victor Jordán Quero,Este,Corporativo
+D-294,T-1137,P-10,2,88.65,C-38,2023-05-18,366.36,Illo,Juguetes,82,Victor Jordán Quero,Este,Corporativo
+D-250,T-1139,P-19,4,47.93,C-38,2023-05-20,487.3,Voluptas,Ropa,52,Victor Jordán Quero,Este,Corporativo
+D-194,T-1033,P-19,1,55.2,C-38,2023-02-03,477.0,Voluptas,Ropa,52,Victor Jordán Quero,Este,Corporativo
+D-298,T-1176,P-11,2,25.78,C-19,2023-06-26,360.92,Nisi,Juguetes,24,Albert Borrell Bauzà,Norte,Minorista
+D-3,T-1074,P-17,1,42.68,C-19,2023-03-16,368.09,Sapiente,Electrónica,46,Albert Borrell Bauzà,Norte,Minorista
+D-288,T-1074,P-29,3,68.63,C-19,2023-03-16,368.09,Culpa,Hogar,34,Albert Borrell Bauzà,Norte,Minorista
+D-358,T-1074,P-8,4,94.97,C-19,2023-03-16,368.09,Hic,Juguetes,62,Albert Borrell Bauzà,Norte,Minorista
+D-178,T-1062,P-22,4,22.68,C-19,2023-03-04,422.93,Aliquam,Electrónica,65,Albert Borrell Bauzà,Norte,Minorista
+D-138,T-1062,P-15,1,55.53,C-19,2023-03-04,422.93,Optio,Hogar,21,Albert Borrell Bauzà,Norte,Minorista
+D-323,T-1176,P-6,1,14.63,C-19,2023-06-26,360.92,Veritatis,Hogar,57,Albert Borrell Bauzà,Norte,Minorista
+D-18,T-1193,P-2,4,17.22,C-39,2023-07-13,334.9,Aliquam,Electrónica,27,Leocadia Arana Rius,Sur,Minorista
+D-219,T-1093,P-2,2,46.79,C-39,2023-04-04,302.57,Aliquam,Electrónica,27,Leocadia Arana Rius,Sur,Minorista
+D-310,T-1022,P-2,3,35.98,C-39,2023-01-23,181.47,Aliquam,Electrónica,27,Leocadia Arana Rius,Sur,Minorista
+D-82,T-1159,P-17,4,45.32,C-39,2023-06-09,377.7,Sapiente,Electrónica,46,Leocadia Arana Rius,Sur,Minorista
+D-229,T-1022,P-9,4,19.37,C-39,2023-01-23,181.47,Quam,Electrónica,88,Leocadia Arana Rius,Sur,Minorista
+D-247,T-1159,P-1,2,12.39,C-39,2023-06-09,377.7,Dolores,Juguetes,77,Leocadia Arana Rius,Sur,Minorista
+D-99,T-1193,P-26,4,40.14,C-39,2023-07-13,334.9,Ipsum,Electrónica,20,Leocadia Arana Rius,Sur,Minorista
+D-374,T-1193,P-6,1,38.72,C-39,2023-07-13,334.9,Veritatis,Hogar,57,Leocadia Arana Rius,Sur,Minorista
+D-154,T-1052,P-6,1,50.58,C-39,2023-02-22,472.77,Veritatis,Hogar,57,Leocadia Arana Rius,Sur,Minorista
+D-163,T-1093,P-6,2,45.91,C-39,2023-04-04,302.57,Veritatis,Hogar,57,Leocadia Arana Rius,Sur,Minorista
+D-186,T-1022,P-19,2,11.18,C-39,2023-01-23,181.47,Voluptas,Ropa,52,Leocadia Arana Rius,Sur,Minorista
+D-344,T-1052,P-14,2,95.52,C-39,2023-02-22,472.77,Delectus,Electrónica,77,Leocadia Arana Rius,Sur,Minorista
+D-262,T-1064,P-29,3,36.5,C-40,2023-03-06,176.42,Culpa,Hogar,34,Gilberto Teruel Murillo,Sur,Online
+D-123,T-1064,P-4,1,75.0,C-40,2023-03-06,176.42,Impedit,Electrónica,46,Gilberto Teruel Murillo,Sur,Online
+D-382,T-1064,P-24,1,40.59,C-40,2023-03-06,176.42,Deserunt,Electrónica,55,Gilberto Teruel Murillo,Sur,Online
+D-84,T-1066,P-9,4,49.52,C-37,2023-03-08,113.42,Quam,Electrónica,88,Azucena Torrent,Sur,Minorista
+D-177,T-1119,P-18,1,50.72,C-37,2023-04-30,292.7,Dolore,Ropa,70,Azucena Torrent,Sur,Minorista
+D-261,T-1066,P-3,4,49.25,C-37,2023-03-08,113.42,Magnam,Hogar,71,Azucena Torrent,Sur,Minorista
+D-90,T-1066,P-24,3,30.9,C-37,2023-03-08,113.42,Deserunt,Electrónica,55,Azucena Torrent,Sur,Minorista
+D-290,T-1119,P-24,1,28.58,C-37,2023-04-30,292.7,Deserunt,Electrónica,55,Azucena Torrent,Sur,Minorista
+D-64,T-1016,P-1,3,21.19,C-3,2023-01-17,186.91,Dolores,Juguetes,77,Gustavo Mata Calvet,Este,Minorista
+D-171,T-1113,P-15,3,92.79,C-3,2023-04-24,413.65,Optio,Hogar,21,Gustavo Mata Calvet,Este,Minorista
+D-103,T-1016,P-4,2,58.01,C-3,2023-01-17,186.91,Impedit,Electrónica,46,Gustavo Mata Calvet,Este,Minorista
+D-287,T-1113,P-4,2,59.88,C-3,2023-04-24,413.65,Impedit,Electrónica,46,Gustavo Mata Calvet,Este,Minorista
+D-314,T-1016,P-27,3,60.98,C-3,2023-01-17,186.91,Delectus,Hogar,71,Gustavo Mata Calvet,Este,Minorista
+D-385,T-1070,P-26,4,38.38,C-3,2023-03-12,397.51,Ipsum,Electrónica,20,Gustavo Mata Calvet,Este,Minorista
+D-94,T-1113,P-19,1,91.58,C-3,2023-04-24,413.65,Voluptas,Ropa,52,Gustavo Mata Calvet,Este,Minorista
+D-166,T-1054,P-13,1,82.26,C-3,2023-02-24,319.05,Expedita,Ropa,97,Gustavo Mata Calvet,Este,Minorista
+D-33,T-1194,P-22,4,35.2,C-13,2023-07-14,202.56,Aliquam,Electrónica,65,Dan Real Páez,Sur,Online
+D-209,T-1194,P-22,1,49.67,C-13,2023-07-14,202.56,Aliquam,Electrónica,65,Dan Real Páez,Sur,Online
+D-24,T-1067,P-24,1,97.25,C-13,2023-03-09,410.99,Deserunt,Electrónica,55,Dan Real Páez,Sur,Online
+D-111,T-1025,P-24,3,61.29,C-13,2023-01-26,403.33,Deserunt,Electrónica,55,Dan Real Páez,Sur,Online
+D-133,T-1190,P-15,3,46.08,C-20,2023-07-10,91.9,Optio,Hogar,21,Cornelio Pedro Cabrera,Sur,Minorista
+D-81,T-1190,P-3,2,88.95,C-20,2023-07-10,91.9,Magnam,Hogar,71,Cornelio Pedro Cabrera,Sur,Minorista
+D-205,T-1190,P-6,3,15.91,C-20,2023-07-10,91.9,Veritatis,Hogar,57,Cornelio Pedro Cabrera,Sur,Minorista

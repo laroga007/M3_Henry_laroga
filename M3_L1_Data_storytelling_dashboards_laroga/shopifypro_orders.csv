@@ -1,0 +1,501 @@
+order_id,order_date,customer_id,customer_segment,region,product_category,product_subcategory,sales_amount,discount,profit
+ORD-1000,2023-01-01,83027746-4db1-4ae9-86fe-288578e937a6,Corporate,North,Furniture,Binders,593.09,0.04,107.78
+ORD-1001,2023-01-02,7a3d4a16-ca51-4c1e-88fc-ad240ec80c87,Corporate,East,Office Supplies,Binders,161.42,0.0,165.51
+ORD-1002,2023-01-03,789e5f68-1124-4102-b638-aa28ed5b2b40,Small Business,West,Office Supplies,Phones,1139.02,0.27,154.27
+ORD-1003,2023-01-04,73a64c38-1ae7-4b06-9c78-6e20e0a8859d,Home Office,East,Office Supplies,Tables,501.93,0.19,-56.21
+ORD-1004,2023-01-05,de9e0b22-d65d-4560-845b-82dc177b63b5,Retail,West,Furniture,Tables,79.29,0.18,376.2
+ORD-1005,2023-01-06,bd3ad61c-21c7-46cb-ae31-0a1979584ed5,Corporate,South,Office Supplies,Phones,1086.91,0.22,18.6
+ORD-1006,2023-01-07,24b3e483-920e-4465-b944-8a34320f4271,Retail,East,Technology,Binders,212.75,0.13,154.33
+ORD-1007,2023-01-08,a8d2f196-5534-481c-9eff-d47cbedfe7cd,Home Office,South,Technology,Copiers,706.28,0.03,319.49
+ORD-1008,2023-01-09,ea2c0d3c-e147-45df-8b4d-6999bc570167,Home Office,East,Technology,Tables,55.67,0.29,29.29
+ORD-1009,2023-01-10,35f5b3d8-2ef2-40dc-8d09-e8140374ffe7,Retail,South,Technology,Binders,114.22,0.12,-92.71
+ORD-1010,2023-01-11,110cf19d-fedc-4531-877b-a1480ac7bfa1,Home Office,North,Technology,Accessories,541.34,0.08,-52.4
+ORD-1011,2023-01-12,3f2e8645-68d1-4060-b559-faeda3265905,Home Office,East,Furniture,Phones,358.18,0.19,-55.79
+ORD-1012,2023-01-13,b30b8dc5-55cc-4c70-8ecc-55392de4ab04,Home Office,North,Technology,Chairs,896.61,0.19,21.06
+ORD-1013,2023-01-14,9a716049-6d3a-4d43-b613-eae553ae9124,Home Office,West,Technology,Tables,1159.91,0.3,-73.97
+ORD-1014,2023-01-15,5d154ca4-017c-4321-85c5-1bad6d6e3ade,Home Office,South,Technology,Tables,295.42,0.3,109.1
+ORD-1015,2023-01-16,8e876abc-5af5-4bfb-9658-2fccf1b9c51d,Retail,North,Office Supplies,Accessories,88.66,0.26,219.62
+ORD-1016,2023-01-17,a63b25de-93cc-497d-b5c3-b40a5a2627b8,Retail,North,Furniture,Copiers,1131.93,0.19,139.15
+ORD-1017,2023-01-18,e952cb2c-952c-481e-b968-8dea2eb094e1,Retail,South,Technology,Accessories,756.66,0.27,244.34
+ORD-1018,2023-01-19,a634f550-6e09-41b6-be9d-f82430f9e6c9,Corporate,West,Office Supplies,Chairs,127.56,0.24,295.94
+ORD-1019,2023-01-20,b5b12176-4125-4498-8ed3-53ae56ebe8d2,Corporate,North,Office Supplies,Binders,1269.46,0.26,194.18
+ORD-1020,2023-01-21,097e0aea-eeee-411f-a958-acd86b26738e,Home Office,West,Furniture,Binders,1005.08,0.27,-1.96
+ORD-1021,2023-01-22,ffe33a55-71cc-4d37-ba7d-bcb4697564bf,Retail,East,Technology,Tables,656.25,0.23,389.86
+ORD-1022,2023-01-23,87568bec-aab6-463a-819a-a48d3dd09b92,Corporate,West,Office Supplies,Accessories,311.87,0.21,228.82
+ORD-1023,2023-01-24,d3718c60-d2cf-4384-8296-5645b97213f7,Retail,North,Technology,Phones,604.69,0.16,375.81
+ORD-1024,2023-01-25,f29fb073-7faa-4c50-bd7f-903ba43bdc37,Small Business,East,Furniture,Phones,1436.01,0.22,399.51
+ORD-1025,2023-01-26,05c7476b-3036-4889-85a6-05560d32e472,Corporate,South,Furniture,Phones,367.52,0.28,395.47
+ORD-1026,2023-01-27,0c072070-7b07-4753-9dbb-0f9c3a549c6f,Small Business,North,Technology,Chairs,122.19,0.08,382.35
+ORD-1027,2023-01-28,f5835bb7-6f95-4a9d-9a59-d37c07bcb524,Corporate,West,Office Supplies,Binders,982.93,0.04,22.78
+ORD-1028,2023-01-29,ae2ac12e-f5b6-4ff5-a49c-d2c9c27f029a,Small Business,East,Office Supplies,Accessories,192.4,0.17,-65.13
+ORD-1029,2023-01-30,56e76b06-fd33-48f4-bf9d-76d4f405404d,Small Business,North,Office Supplies,Copiers,1264.97,0.11,318.98
+ORD-1030,2023-01-31,ba144170-ff18-4bc9-a3aa-aa8bc7bba81d,Corporate,South,Technology,Chairs,1170.87,0.22,334.41
+ORD-1031,2023-02-01,48310405-bce1-418d-a415-2c0135c33094,Corporate,North,Technology,Tables,1073.25,0.12,245.13
+ORD-1032,2023-02-02,b4198937-2955-4a6c-920e-667aca21bda0,Small Business,West,Technology,Copiers,1266.89,0.27,70.81
+ORD-1033,2023-02-03,1e8c475d-f282-41da-a3e6-1dea41bae2db,Retail,East,Technology,Binders,545.37,0.22,-31.95
+ORD-1034,2023-02-04,e95a9e96-88d2-47c3-a58c-156067287b0e,Small Business,South,Technology,Chairs,886.97,0.25,-3.38
+ORD-1035,2023-02-05,1001684f-b74f-49b6-90bc-6ae4c71dfa79,Corporate,West,Office Supplies,Chairs,707.29,0.19,327.07
+ORD-1036,2023-02-06,e32d78b6-a928-48c6-a382-04bd58b1bf64,Small Business,East,Technology,Binders,892.09,0.24,6.06
+ORD-1037,2023-02-07,7dc79fe3-0878-4a3e-93cc-a50b341e2076,Home Office,West,Furniture,Chairs,1095.58,0.08,346.43
+ORD-1038,2023-02-08,b81f1ecd-6ad9-4f3a-993b-acd7c8b8513f,Home Office,East,Furniture,Tables,336.73,0.23,-73.76
+ORD-1039,2023-02-09,d7dc8dff-c2a3-4354-9399-d82898410e1f,Home Office,North,Technology,Accessories,1437.66,0.16,29.65
+ORD-1040,2023-02-10,19fc662d-b196-4604-a068-44c4b7a2abd6,Home Office,East,Technology,Phones,748.19,0.26,110.74
+ORD-1041,2023-02-11,104766b8-eb86-49d2-8c6a-faf7e4b28f94,Home Office,East,Office Supplies,Copiers,589.09,0.3,277.45
+ORD-1042,2023-02-12,dfa60299-5cfc-4812-94cf-a05f797f3205,Home Office,South,Office Supplies,Chairs,559.62,0.14,108.09
+ORD-1043,2023-02-13,6b58d6ec-f5b9-4b54-a048-25e4d4bccf35,Home Office,North,Office Supplies,Phones,1289.77,0.3,241.4
+ORD-1044,2023-02-14,e3033f7a-cb94-4bfb-b271-2ed28d9bc69c,Corporate,East,Office Supplies,Tables,1117.75,0.22,375.33
+ORD-1045,2023-02-15,fd8c693e-c51d-404e-979f-e94e10f1d4b9,Corporate,West,Furniture,Accessories,911.56,0.27,310.2
+ORD-1046,2023-02-16,40297245-f9ab-4606-8065-c35e5ae237df,Retail,North,Office Supplies,Accessories,902.82,0.26,-19.12
+ORD-1047,2023-02-17,d2741ca7-de40-4176-a23b-17f4b860ea8e,Home Office,South,Furniture,Binders,389.05,0.25,230.22
+ORD-1048,2023-02-18,7556e6c6-5cb1-46c4-87d3-7d01bff69ba8,Corporate,West,Technology,Binders,1124.62,0.29,83.17
+ORD-1049,2023-02-19,54586269-cc9f-41e8-93fe-480c8ede8dc8,Home Office,North,Furniture,Binders,796.6,0.04,-25.95
+ORD-1050,2023-02-20,2326b4e7-4411-4f3d-8cc1-e34b539103e6,Retail,West,Technology,Chairs,601.13,0.02,389.77
+ORD-1051,2023-02-21,2a616f60-a3c9-4df1-8331-ae00289e7723,Home Office,East,Office Supplies,Copiers,1262.46,0.2,297.47
+ORD-1052,2023-02-22,a342f6a8-09b3-41ac-91aa-f661eeecfaf4,Home Office,East,Furniture,Tables,625.57,0.02,7.67
+ORD-1053,2023-02-23,6c4ff85b-76d0-465e-ae9b-17cba2fe2605,Corporate,West,Technology,Tables,882.9,0.2,-19.27
+ORD-1054,2023-02-24,ccaed632-b81a-490a-b4fc-7596d11587cd,Retail,South,Technology,Copiers,707.51,0.02,303.64
+ORD-1055,2023-02-25,923b2769-f6c0-4be6-8ad2-9f7150035e3b,Retail,South,Technology,Copiers,1106.92,0.24,185.29
+ORD-1056,2023-02-26,60d9fb85-cd4c-4906-ac19-58f33d9fce9e,Corporate,West,Office Supplies,Accessories,1454.02,0.29,14.68
+ORD-1057,2023-02-27,e3fc4c5d-09aa-4c74-b2e1-c9a2f78750dd,Small Business,West,Office Supplies,Tables,1104.04,0.2,219.95
+ORD-1058,2023-02-28,87588b84-b3cf-4ce4-b4be-1e51b709e29f,Corporate,South,Furniture,Binders,886.39,0.04,156.7
+ORD-1059,2023-03-01,21f86580-8bca-4060-8f87-9dab0062467d,Retail,North,Furniture,Tables,974.67,0.03,67.68
+ORD-1060,2023-03-02,04df494c-b846-4f9a-880f-99d989208214,Small Business,North,Furniture,Chairs,989.22,0.26,115.34
+ORD-1061,2023-03-03,e5c33605-7746-47a3-9b2f-6650af3c0cc4,Corporate,West,Furniture,Tables,392.3,0.09,146.35
+ORD-1062,2023-03-04,a082e38a-61fb-4dda-9622-c9ad1dd133a3,Small Business,East,Furniture,Tables,1404.57,0.27,108.52
+ORD-1063,2023-03-05,7e3a2067-36d4-4532-824f-381fc64ddca9,Retail,North,Technology,Binders,844.87,0.05,-35.71
+ORD-1064,2023-03-06,2a4fbd18-5120-45bb-9681-9210e6bc3a3a,Corporate,North,Office Supplies,Binders,312.01,0.23,-1.2
+ORD-1065,2023-03-07,3f5129b9-4c22-4d52-9100-55ae0952f0ad,Small Business,West,Technology,Phones,512.65,0.26,178.91
+ORD-1066,2023-03-08,683f1e7b-4df3-4aa0-8fa8-11eb870f5a0d,Corporate,East,Furniture,Chairs,77.43,0.1,363.83
+ORD-1067,2023-03-09,f44c084a-1e39-4065-b568-4816df411db5,Small Business,West,Technology,Binders,1429.01,0.09,-41.56
+ORD-1068,2023-03-10,fdd24ced-5250-4190-8295-541c422c362d,Corporate,South,Furniture,Tables,879.26,0.04,271.52
+ORD-1069,2023-03-11,e92bff18-4a82-44aa-91e4-bc4d46932e0a,Corporate,West,Furniture,Tables,125.45,0.06,107.53
+ORD-1070,2023-03-12,1cbde5cd-83f9-4016-a8ff-d2397a9fdee8,Small Business,South,Technology,Accessories,112.26,0.3,202.08
+ORD-1071,2023-03-13,da068ebe-d607-4f57-8a68-0292a588095b,Small Business,East,Furniture,Tables,1467.71,0.2,187.09
+ORD-1072,2023-03-14,c6460890-9f01-4857-bac2-4a10ca6971bb,Corporate,East,Office Supplies,Binders,245.07,0.01,193.09
+ORD-1073,2023-03-15,466e5854-3452-4908-8910-41ee14590986,Corporate,East,Furniture,Tables,144.58,0.18,312.89
+ORD-1074,2023-03-16,b0792d6f-d31c-4d8a-9d0b-9a3e7a24dda0,Retail,South,Technology,Copiers,645.17,0.22,389.03
+ORD-1075,2023-03-17,3341fe67-d44e-4299-865d-65283d3425a0,Home Office,East,Technology,Tables,1179.73,0.1,328.5
+ORD-1076,2023-03-18,a47fecdc-eee0-4d41-9066-532937451d2f,Retail,South,Office Supplies,Binders,371.86,0.05,86.3
+ORD-1077,2023-03-19,0067f361-5db7-4611-9c04-4aac567ab1a0,Small Business,West,Furniture,Copiers,1356.71,0.17,23.64
+ORD-1078,2023-03-20,42becee5-61f4-496f-9895-df638486f829,Home Office,North,Technology,Chairs,707.02,0.24,266.74
+ORD-1079,2023-03-21,e88674b8-2e9b-4956-8b95-b083d39fd48d,Small Business,East,Office Supplies,Accessories,492.68,0.28,92.76
+ORD-1080,2023-03-22,cabfefa1-ce81-4bf9-aa31-1290b7bac02a,Corporate,North,Technology,Accessories,1125.56,0.21,296.35
+ORD-1081,2023-03-23,0c239a5c-f681-4aff-8296-23cb7149973d,Home Office,North,Office Supplies,Copiers,1021.49,0.26,19.13
+ORD-1082,2023-03-24,7b667be4-37f3-437d-ac14-01cf5ac286a0,Corporate,South,Technology,Phones,1284.11,0.05,349.19
+ORD-1083,2023-03-25,26b52747-b3e6-482d-bd4b-81d7fc8ecd3c,Home Office,South,Furniture,Accessories,1375.19,0.2,143.83
+ORD-1084,2023-03-26,b4617071-125d-4c61-b0a3-dfa8312b0336,Home Office,West,Furniture,Binders,686.91,0.26,89.77
+ORD-1085,2023-03-27,a125c65b-87f1-42d1-b228-5ebdcf44689e,Home Office,East,Furniture,Binders,548.45,0.15,386.65
+ORD-1086,2023-03-28,8541fec8-edd9-45dd-b0a8-f19355effd6c,Small Business,North,Office Supplies,Accessories,774.96,0.01,-14.26
+ORD-1087,2023-03-29,b6de5ece-002a-4b1f-b6d8-14a4a03f42e4,Retail,West,Office Supplies,Binders,1002.9,0.2,300.02
+ORD-1088,2023-03-30,0befde61-34aa-464e-a34e-518b0d6cc4fa,Corporate,South,Office Supplies,Phones,1317.65,0.08,228.81
+ORD-1089,2023-03-31,2e96bdfc-f6b5-4d05-bc21-c895773afd56,Home Office,West,Office Supplies,Chairs,1489.76,0.04,86.02
+ORD-1090,2023-04-01,f5c1966a-2fb1-4f15-81b4-5fcfa065a35f,Small Business,West,Office Supplies,Phones,1488.24,0.02,222.38
+ORD-1091,2023-04-02,73cf9cde-4db3-4707-84d5-8bc751029fe8,Small Business,East,Office Supplies,Chairs,496.49,0.19,47.98
+ORD-1092,2023-04-03,37956338-cf0f-4952-9779-ec34e2d82341,Home Office,West,Technology,Accessories,843.16,0.0,101.65
+ORD-1093,2023-04-04,bf712450-7023-4bd0-875c-5d9ba8fcb950,Home Office,East,Technology,Chairs,1384.15,0.05,386.67
+ORD-1094,2023-04-05,27f3e743-f57b-4722-bd86-9534ee86f911,Home Office,East,Furniture,Chairs,175.93,0.08,159.84
+ORD-1095,2023-04-06,b29b580f-e789-409a-a802-0c7f203c61c9,Small Business,South,Technology,Binders,288.49,0.22,241.26
+ORD-1096,2023-04-07,83f42669-bd69-467f-a028-63ceb75630bb,Retail,South,Furniture,Tables,595.67,0.16,123.62
+ORD-1097,2023-04-08,8711ce42-acf2-424a-98f7-eb9a7fa4cf91,Corporate,South,Furniture,Accessories,495.79,0.13,84.64
+ORD-1098,2023-04-09,a091256b-b413-4ff9-9510-c524f35acea0,Corporate,West,Technology,Binders,334.3,0.3,-98.7
+ORD-1099,2023-04-10,4859068c-8330-45fd-952b-b1863e014a7c,Corporate,West,Technology,Accessories,553.99,0.09,-32.96
+ORD-1100,2023-04-11,3139afb2-4e3b-4f3f-8b47-d228465e30b4,Small Business,East,Furniture,Binders,1020.72,0.26,332.64
+ORD-1101,2023-04-12,416e382f-a181-4b05-8a00-3a4cbaa17d63,Home Office,South,Furniture,Phones,1424.25,0.11,343.74
+ORD-1102,2023-04-13,39c98571-5b46-445d-9151-ab615066d925,Corporate,West,Technology,Chairs,998.88,0.2,-10.03
+ORD-1103,2023-04-14,104fbfb0-efba-42e0-a8ad-5e9fc91500f2,Retail,North,Office Supplies,Binders,593.52,0.26,277.08
+ORD-1104,2023-04-15,31696820-58b8-4cc9-bcfa-53f6a576ea48,Home Office,North,Office Supplies,Phones,568.85,0.0,359.31
+ORD-1105,2023-04-16,44c662ea-f969-4a55-8eae-4019c184d2f6,Home Office,West,Office Supplies,Binders,1318.22,0.23,255.22
+ORD-1106,2023-04-17,2bbac96f-aa29-4a59-9a18-0e3a18ef772e,Corporate,East,Office Supplies,Chairs,1220.2,0.22,371.31
+ORD-1107,2023-04-18,bbb9eb34-99d3-4069-9f53-a2dfff64faf5,Home Office,North,Office Supplies,Copiers,1029.64,0.17,387.74
+ORD-1108,2023-04-19,ab0ae978-f7c7-4f79-a9eb-f1af6bb7950d,Retail,North,Technology,Phones,886.69,0.11,-78.87
+ORD-1109,2023-04-20,a9dc3bc2-0cf4-4ac4-bd7c-ffddeb4616c9,Small Business,East,Technology,Accessories,1385.99,0.13,220.34
+ORD-1110,2023-04-21,452c99f4-3164-4a94-9aa2-447901980b8b,Corporate,South,Office Supplies,Binders,603.69,0.25,35.26
+ORD-1111,2023-04-22,eb34d152-ccb2-4e97-ad3b-c1d701547f38,Small Business,East,Office Supplies,Copiers,204.31,0.26,193.65
+ORD-1112,2023-04-23,891acc8a-3a08-40b2-bd65-f8d52c86764c,Small Business,East,Office Supplies,Accessories,257.04,0.1,303.67
+ORD-1113,2023-04-24,55b7f0ce-4d3f-4422-9880-da0b927ad6fc,Home Office,North,Office Supplies,Binders,1277.81,0.14,255.82
+ORD-1114,2023-04-25,f05bd66a-827d-410e-9607-020338979fc3,Retail,West,Furniture,Chairs,247.12,0.2,243.26
+ORD-1115,2023-04-26,e489dcf6-ee23-4567-9018-40febde2dc15,Home Office,South,Technology,Tables,1299.18,0.09,130.7
+ORD-1116,2023-04-27,cad8b0df-73b2-4cdb-ab31-5d88098a8836,Corporate,East,Office Supplies,Chairs,1301.43,0.12,134.47
+ORD-1117,2023-04-28,cfff4292-3f1f-4c9d-9239-afe6d2fc5098,Retail,East,Furniture,Chairs,1202.13,0.18,202.13
+ORD-1118,2023-04-29,0e7c2f3f-4d8f-487a-a15c-1022dfb28594,Corporate,North,Office Supplies,Binders,812.71,0.25,41.32
+ORD-1119,2023-04-30,034d6200-4491-4e45-81ec-28e24d42d141,Home Office,North,Technology,Binders,1499.48,0.03,132.74
+ORD-1120,2023-05-01,b6d47dd5-47e2-433e-872b-615888569154,Corporate,West,Technology,Copiers,1346.71,0.13,352.64
+ORD-1121,2023-05-02,9c40307b-9717-40bc-832f-5c5c79cf1ec7,Home Office,North,Technology,Binders,274.97,0.08,110.72
+ORD-1122,2023-05-03,3b32c061-6387-4658-bdfb-083e8a6d5df4,Small Business,East,Furniture,Copiers,1231.02,0.24,3.83
+ORD-1123,2023-05-04,85560aa6-d4de-48e3-9237-cf8ffbcbe17b,Corporate,South,Technology,Tables,943.48,0.22,337.8
+ORD-1124,2023-05-05,87d0d449-8092-4fab-b492-5ecb4820e427,Retail,North,Furniture,Copiers,814.25,0.09,155.74
+ORD-1125,2023-05-06,e5871135-95d2-43ad-9720-dadab8a870e1,Corporate,East,Furniture,Binders,1185.76,0.12,80.43
+ORD-1126,2023-05-07,1dcf5575-0a1a-47da-83e1-919c15ab0f56,Retail,South,Furniture,Copiers,715.01,0.14,-54.05
+ORD-1127,2023-05-08,bdfb2e85-83e7-45fe-983c-8e2358ecb748,Home Office,South,Office Supplies,Copiers,622.28,0.03,228.98
+ORD-1128,2023-05-09,1df0c8f4-5c02-4aba-a09c-07763627ed70,Small Business,East,Technology,Phones,81.21,0.17,215.37
+ORD-1129,2023-05-10,b4dfa0ae-d74c-4399-9304-6c871d2823f0,Small Business,North,Technology,Copiers,898.65,0.03,144.2
+ORD-1130,2023-05-11,c36bd7d6-62e7-40f5-906d-e13777cc5683,Small Business,North,Furniture,Copiers,1106.61,0.2,260.8
+ORD-1131,2023-05-12,7fe346e6-1e6e-4139-86d7-438bef0a92cb,Small Business,North,Technology,Accessories,1409.42,0.2,292.24
+ORD-1132,2023-05-13,ffc1da92-a16e-4769-b14c-d4d0dee0c5ed,Home Office,West,Office Supplies,Copiers,678.07,0.11,-50.34
+ORD-1133,2023-05-14,60a38b79-2316-4857-9971-aa10650c79d7,Retail,North,Furniture,Phones,176.85,0.22,152.36
+ORD-1134,2023-05-15,0ed88e93-b9b6-48ff-b628-65f2da4913e1,Small Business,South,Furniture,Accessories,575.51,0.26,296.73
+ORD-1135,2023-05-16,000d4757-9a59-481f-87bc-d8ef6b14e24c,Home Office,West,Technology,Chairs,519.42,0.09,374.45
+ORD-1136,2023-05-17,50eaed8b-237f-49de-89c5-8f6e71e2d7f3,Small Business,South,Office Supplies,Binders,759.28,0.24,255.86
+ORD-1137,2023-05-18,f7a2655b-6a5f-41da-8fa7-521de3193df3,Retail,West,Office Supplies,Tables,1144.44,0.2,110.74
+ORD-1138,2023-05-19,2450f08f-0564-4ce7-a40a-785000fd9ccb,Home Office,East,Office Supplies,Phones,1060.67,0.13,318.29
+ORD-1139,2023-05-20,bd69a5a6-77c4-408c-a812-f214acfa7801,Corporate,East,Technology,Chairs,1291.32,0.2,269.63
+ORD-1140,2023-05-21,07e485d4-64a1-4927-a019-e82b33d99b2f,Home Office,West,Technology,Phones,226.83,0.11,368.82
+ORD-1141,2023-05-22,857839d9-a78c-4f66-a579-0782bfaac67e,Small Business,East,Furniture,Chairs,591.77,0.26,319.41
+ORD-1142,2023-05-23,80969407-95ab-4c20-83ab-8e51c734ea52,Retail,South,Technology,Copiers,1266.71,0.0,-32.31
+ORD-1143,2023-05-24,80b66486-0a83-4bba-90f9-8efae196f091,Small Business,East,Technology,Copiers,1344.78,0.11,39.04
+ORD-1144,2023-05-25,ef369433-f576-4dfe-93dd-a3c1cd028872,Retail,East,Office Supplies,Phones,1175.42,0.28,262.1
+ORD-1145,2023-05-26,4ac860d8-c3ac-4406-9b8d-f7c3d647e328,Small Business,West,Office Supplies,Accessories,882.49,0.25,158.18
+ORD-1146,2023-05-27,41c647ac-4645-4624-9b17-8a8e0ca82346,Home Office,South,Office Supplies,Binders,552.73,0.17,95.59
+ORD-1147,2023-05-28,9082d194-2bd7-418e-aa81-9746c2490f7e,Retail,North,Technology,Chairs,1226.21,0.12,-34.75
+ORD-1148,2023-05-29,75261715-2d24-46c1-b0a3-53bcab6b6f16,Home Office,West,Office Supplies,Chairs,154.7,0.1,397.61
+ORD-1149,2023-05-30,e5e2a5f8-82e8-4bb5-9e2b-923c3564362e,Corporate,West,Technology,Binders,931.41,0.17,26.9
+ORD-1150,2023-05-31,07f424fb-fe0e-423c-9bba-4d3155b2b35b,Home Office,North,Furniture,Copiers,247.42,0.1,391.83
+ORD-1151,2023-06-01,79c90fc9-a6bd-4160-9751-b57695fd75e1,Retail,East,Office Supplies,Tables,1206.5,0.27,283.21
+ORD-1152,2023-06-02,b15a5520-2207-4e49-b49a-3dbbbb89ece7,Corporate,North,Office Supplies,Copiers,1301.82,0.01,196.63
+ORD-1153,2023-06-03,a79e2198-4de9-4751-a8a4-062d39a963f8,Corporate,West,Furniture,Copiers,1375.15,0.0,274.31
+ORD-1154,2023-06-04,ff5d8f60-047b-4042-ad17-cf6c27f0ad63,Retail,West,Technology,Binders,88.55,0.06,336.28
+ORD-1155,2023-06-05,50d5754e-2fde-4fac-a894-9c993b5b2a35,Small Business,West,Furniture,Phones,215.02,0.08,-81.68
+ORD-1156,2023-06-06,4cb28d9c-d5ae-4efb-a87c-c7e52d92e7b5,Corporate,South,Office Supplies,Binders,850.7,0.29,181.43
+ORD-1157,2023-06-07,605e131e-0e13-4e74-8dee-0d46ccd825cb,Retail,West,Furniture,Binders,1442.5,0.1,310.7
+ORD-1158,2023-06-08,a3ea2394-fd7f-4305-bfd4-ebbc39dac1a0,Corporate,North,Technology,Chairs,644.39,0.26,-56.17
+ORD-1159,2023-06-09,0760b89a-4da6-4442-abca-0361f53afb64,Home Office,West,Office Supplies,Binders,1031.04,0.05,107.35
+ORD-1160,2023-06-10,373d3312-993c-47a7-a956-fba94958c787,Home Office,West,Office Supplies,Tables,1211.68,0.13,295.38
+ORD-1161,2023-06-11,56656cf7-6695-40bf-bd1a-433511cf8d31,Retail,South,Office Supplies,Accessories,609.71,0.22,137.19
+ORD-1162,2023-06-12,08768bb5-06d3-4831-9920-46fd2735390d,Corporate,North,Technology,Tables,1197.1,0.03,167.87
+ORD-1163,2023-06-13,f18972f7-3486-4eb8-b29d-ee9cd220505c,Corporate,East,Office Supplies,Phones,232.37,0.14,287.84
+ORD-1164,2023-06-14,017bbca3-73c2-4f31-a02c-7418f1a76c47,Corporate,West,Office Supplies,Tables,72.86,0.11,344.27
+ORD-1165,2023-06-15,168bb332-fdfb-4ad6-812c-a773ac879596,Corporate,East,Furniture,Chairs,1175.73,0.02,183.17
+ORD-1166,2023-06-16,4c35844f-3988-45f1-8756-69a63a1c2bce,Retail,North,Furniture,Chairs,543.26,0.03,0.29
+ORD-1167,2023-06-17,c79323f7-a968-47a2-900b-eae58bcd3276,Retail,North,Office Supplies,Tables,658.31,0.21,176.25
+ORD-1168,2023-06-18,7f9071ae-a6df-4622-b8a1-7a9b3e35ced1,Home Office,East,Furniture,Tables,1292.46,0.19,-10.95
+ORD-1169,2023-06-19,75fb6bd7-a080-458f-a1a3-61570053a121,Corporate,West,Office Supplies,Chairs,1498.27,0.29,170.47
+ORD-1170,2023-06-20,35251cd6-a998-4f3c-875b-d7cdc7cab8fe,Home Office,South,Technology,Binders,131.81,0.17,-5.43
+ORD-1171,2023-06-21,45f24380-049f-4a95-916c-3ae90d653576,Home Office,East,Technology,Chairs,433.74,0.29,333.36
+ORD-1172,2023-06-22,f0e98888-8085-4294-b009-e8e31e17eb40,Corporate,East,Office Supplies,Binders,628.36,0.1,50.06
+ORD-1173,2023-06-23,5ddf9beb-e75a-4a4a-9f33-9c11d1917ef8,Home Office,East,Technology,Tables,1140.53,0.07,145.76
+ORD-1174,2023-06-24,127d1053-ef6d-44d1-adbb-0567422718e0,Corporate,North,Office Supplies,Copiers,206.35,0.26,118.76
+ORD-1175,2023-06-25,881aa574-2c7d-407b-a829-7f3b157654ec,Corporate,South,Office Supplies,Phones,1250.12,0.02,75.65
+ORD-1176,2023-06-26,d611d47d-055d-4a9e-83ea-7e8092195ed8,Small Business,West,Furniture,Binders,832.87,0.02,166.96
+ORD-1177,2023-06-27,2f7e7898-141b-4bb9-acaa-e5070c65a25e,Small Business,East,Office Supplies,Copiers,605.97,0.1,315.43
+ORD-1178,2023-06-28,be3606f7-38ca-454c-b624-8e32782a0028,Home Office,South,Technology,Tables,1400.37,0.2,-17.33
+ORD-1179,2023-06-29,6ee587a5-e60a-4338-bf15-e727c78fd09a,Home Office,East,Furniture,Copiers,518.3,0.29,263.33
+ORD-1180,2023-06-30,f344f4e1-a086-40b8-ae68-de5a5c2b62ba,Retail,West,Technology,Binders,752.72,0.01,247.74
+ORD-1181,2023-07-01,2fde20c1-3970-4925-b58f-9ce7840ba87b,Small Business,South,Technology,Accessories,709.74,0.22,155.85
+ORD-1182,2023-07-02,463d5116-b88f-4ec6-92af-523b460b4669,Home Office,West,Technology,Phones,1272.81,0.13,166.79
+ORD-1183,2023-07-03,a4423021-e5f3-4dd1-9ff4-361dd38d0ff2,Retail,East,Furniture,Phones,1146.34,0.08,240.21
+ORD-1184,2023-07-04,85a1fb7e-2765-4470-8d27-b64b2139a415,Corporate,East,Furniture,Tables,1149.52,0.27,128.25
+ORD-1185,2023-07-05,bda44ea3-2d74-464a-a9b8-8d412914ed4d,Corporate,West,Office Supplies,Chairs,787.48,0.02,290.6
+ORD-1186,2023-07-06,32097549-b37d-4eb5-9b06-8e05b0f6f842,Retail,West,Furniture,Tables,824.24,0.08,147.34
+ORD-1187,2023-07-07,56a7e67d-daf4-4fbc-afa8-b1bc676e3f75,Retail,East,Office Supplies,Chairs,1034.53,0.19,318.41
+ORD-1188,2023-07-08,f2a0bae7-5544-475e-88c8-90cc81646f5b,Small Business,East,Technology,Phones,1373.64,0.08,73.05
+ORD-1189,2023-07-09,ea268f36-047d-4ccb-9e66-37df3f6b8110,Corporate,West,Technology,Accessories,361.72,0.27,103.33
+ORD-1190,2023-07-10,de809a8c-1696-4494-ab1d-0827e5e5a3f4,Retail,West,Furniture,Tables,534.21,0.19,206.92
+ORD-1191,2023-07-11,ddf99e1a-129b-4e64-a1b0-fd8c0f9b8972,Retail,West,Technology,Accessories,346.89,0.03,-51.19
+ORD-1192,2023-07-12,497bb32d-9109-4b21-bd5b-dcd01ceafd54,Small Business,East,Technology,Binders,1240.26,0.12,40.33
+ORD-1193,2023-07-13,45d694c1-a9d5-470d-aa79-978f083f8bec,Retail,West,Furniture,Binders,755.04,0.24,-81.19
+ORD-1194,2023-07-14,6a11e6fe-c1ca-456d-b60a-3d0965235cf9,Home Office,South,Furniture,Phones,1391.09,0.23,149.44
+ORD-1195,2023-07-15,b6c63011-d29c-4138-b707-e9c807858754,Home Office,West,Office Supplies,Tables,1237.8,0.25,296.79
+ORD-1196,2023-07-16,a08b1dee-4a54-4989-b1ad-cc6630d60a83,Corporate,South,Technology,Phones,256.38,0.15,-3.36
+ORD-1197,2023-07-17,92db4f8f-2be0-4288-9a31-be9336bfd034,Small Business,West,Technology,Chairs,1210.35,0.27,-43.97
+ORD-1198,2023-07-18,4c8b6479-092f-4c74-867e-dc85872049eb,Corporate,North,Technology,Binders,1319.03,0.28,-63.02
+ORD-1199,2023-07-19,3a089d42-b744-436e-b00b-bad5606f1092,Home Office,West,Technology,Accessories,851.6,0.02,132.33
+ORD-1200,2023-07-20,adf4ac04-fa54-402a-aa81-37fc0017f72f,Small Business,South,Technology,Accessories,329.75,0.14,391.1
+ORD-1201,2023-07-21,4defacb1-716a-4883-8d57-ee7be31794ae,Retail,North,Office Supplies,Tables,1351.29,0.21,193.25
+ORD-1202,2023-07-22,46d57612-0702-4604-8765-454b54d65c76,Retail,West,Furniture,Accessories,882.74,0.28,-69.2
+ORD-1203,2023-07-23,88077287-b5b2-422c-bb04-b38710539e2b,Home Office,West,Office Supplies,Chairs,814.42,0.23,361.89
+ORD-1204,2023-07-24,0164fa23-52f7-4800-8408-97c4f2d73269,Corporate,East,Office Supplies,Phones,441.87,0.16,319.31
+ORD-1205,2023-07-25,7ae4eecf-3e4f-43b0-8792-d4cbc5aa4c47,Home Office,East,Office Supplies,Binders,187.55,0.06,-50.44
+ORD-1206,2023-07-26,43f91c02-0305-4e9f-acfe-bb6c73274d82,Corporate,East,Technology,Tables,1142.81,0.06,24.52
+ORD-1207,2023-07-27,cce272c1-27e8-4200-818a-0f9c68399fb7,Corporate,South,Furniture,Chairs,566.03,0.01,357.54
+ORD-1208,2023-07-28,d79f0976-e6de-4b30-be7b-dbf8d2f33092,Retail,East,Furniture,Binders,996.55,0.04,254.16
+ORD-1209,2023-07-29,d1a43576-db52-4b4f-8182-de944f448c3a,Small Business,East,Technology,Binders,469.75,0.06,48.0
+ORD-1210,2023-07-30,df3f1a8d-47f2-4a06-a075-06b0ade03368,Small Business,North,Furniture,Chairs,235.93,0.16,368.47
+ORD-1211,2023-07-31,8b00ba9f-4aa1-4a2c-97c9-474c25f5caf6,Small Business,East,Furniture,Phones,1371.88,0.17,12.12
+ORD-1212,2023-08-01,9151e652-e072-4137-b9e0-170070ad462d,Retail,North,Technology,Binders,1269.81,0.23,259.45
+ORD-1213,2023-08-02,2b738ecf-6224-44e8-ab03-26962cef8585,Home Office,West,Office Supplies,Binders,569.63,0.3,231.4
+ORD-1214,2023-08-03,f76ae87e-b29c-4607-9c39-b735d974445f,Small Business,East,Technology,Binders,1298.06,0.15,334.0
+ORD-1215,2023-08-04,768f9ea7-7bee-4ba3-a076-818eeb6afc7f,Home Office,East,Technology,Phones,364.9,0.09,348.64
+ORD-1216,2023-08-05,8e01505d-345e-49e1-99ea-1c1df61b9578,Corporate,East,Furniture,Tables,326.28,0.02,33.52
+ORD-1217,2023-08-06,a5d5fad5-42d4-41db-ae49-73c34e3d4efe,Retail,North,Furniture,Phones,1319.16,0.28,2.17
+ORD-1218,2023-08-07,2f658104-e4ee-4d00-a6e1-2b70cba009c9,Small Business,South,Office Supplies,Phones,583.52,0.11,352.05
+ORD-1219,2023-08-08,d453154a-3b5e-4582-9ffa-43f8c92322f2,Retail,East,Furniture,Binders,1426.64,0.28,173.14
+ORD-1220,2023-08-09,dc05d75a-b2f1-4c65-ba6a-693a9b56be7f,Corporate,North,Technology,Accessories,600.29,0.16,251.16
+ORD-1221,2023-08-10,4eeb616a-c9ca-44f9-b59a-4843b352e4f9,Retail,South,Technology,Binders,1425.71,0.02,308.09
+ORD-1222,2023-08-11,fc30637e-e919-43ec-9b3a-17c1f47f562e,Home Office,North,Furniture,Copiers,241.25,0.2,17.36
+ORD-1223,2023-08-12,8d3ddc50-c007-49af-89f4-0adb2e6ced07,Retail,North,Office Supplies,Accessories,991.36,0.17,223.62
+ORD-1224,2023-08-13,61872f6a-fa59-4440-94ce-2600937d5c24,Home Office,South,Technology,Chairs,387.86,0.16,330.1
+ORD-1225,2023-08-14,1d62a2c3-33f1-449f-9c4e-a303e27c1d36,Small Business,North,Furniture,Tables,1086.53,0.04,-43.47
+ORD-1226,2023-08-15,24856938-8472-4b0d-aa44-274a792f9af7,Small Business,South,Furniture,Tables,528.13,0.21,306.24
+ORD-1227,2023-08-16,8c51dceb-d7d9-45b6-845c-14a60df81828,Corporate,North,Furniture,Copiers,58.4,0.26,-4.37
+ORD-1228,2023-08-17,2f929020-e6d4-42c0-84cf-65c3daad0249,Corporate,East,Furniture,Tables,1497.07,0.1,130.22
+ORD-1229,2023-08-18,a03cbe0e-682d-4b9e-a1a6-709b657e41a2,Small Business,South,Technology,Copiers,512.36,0.2,-36.6
+ORD-1230,2023-08-19,3109dd54-7fff-4f9b-bbd7-008f258ecc49,Small Business,North,Office Supplies,Chairs,531.11,0.25,248.66
+ORD-1231,2023-08-20,44a9f564-ef1f-4ed9-a392-c4abca777642,Home Office,East,Furniture,Phones,1318.09,0.11,99.14
+ORD-1232,2023-08-21,1c56f79d-1b6a-46c0-ac96-da347111fba4,Home Office,North,Technology,Phones,1123.42,0.05,59.63
+ORD-1233,2023-08-22,070b5948-ca01-438c-9d1b-9931fe44e334,Home Office,West,Furniture,Chairs,1429.9,0.11,385.2
+ORD-1234,2023-08-23,051df7d0-2d4c-42f8-ad3a-e4b164048f46,Home Office,South,Office Supplies,Copiers,252.52,0.12,296.71
+ORD-1235,2023-08-24,bbd1c86f-3754-42ea-9b9c-95a876875ea9,Retail,North,Technology,Copiers,606.78,0.11,65.25
+ORD-1236,2023-08-25,666b0514-c4de-4765-9344-6e07f69d9102,Corporate,East,Office Supplies,Accessories,483.1,0.02,171.64
+ORD-1237,2023-08-26,075911ee-666d-4d48-9a3c-ad308de2be8f,Retail,West,Furniture,Accessories,725.49,0.1,-54.89
+ORD-1238,2023-08-27,d83ee862-3ae8-4a52-af0b-7bbb98f7ba5c,Retail,South,Office Supplies,Phones,63.63,0.23,380.58
+ORD-1239,2023-08-28,df000326-021d-4feb-a4c9-06bd6981a2f2,Home Office,East,Technology,Tables,256.79,0.23,306.44
+ORD-1240,2023-08-29,d34f11a6-ace7-41b5-9435-9d12d7b26885,Small Business,West,Office Supplies,Binders,1271.08,0.18,304.43
+ORD-1241,2023-08-30,b59bceec-f5d2-41a2-8bb4-c79232e14828,Retail,East,Furniture,Tables,1270.32,0.21,-44.75
+ORD-1242,2023-08-31,9b848a62-b195-432a-93fa-c67cef656b23,Corporate,West,Technology,Chairs,1408.4,0.23,89.7
+ORD-1243,2023-09-01,6e57c3e2-4dea-4f4d-9af7-741d3f2cff06,Home Office,North,Technology,Chairs,503.84,0.03,-41.34
+ORD-1244,2023-09-02,09eacc7d-3e01-43d0-99bd-1e957b99d41c,Retail,South,Furniture,Chairs,1318.1,0.22,203.11
+ORD-1245,2023-09-03,d73a2f27-9bc0-4a9a-98a9-313853c52881,Home Office,North,Office Supplies,Accessories,64.72,0.24,238.3
+ORD-1246,2023-09-04,7ffea8a6-aaa8-4e18-92b1-c74414de4a20,Home Office,East,Technology,Phones,939.91,0.2,-88.99
+ORD-1247,2023-09-05,1798df49-77de-498d-8f08-a54f9fbe19bf,Small Business,West,Furniture,Phones,283.0,0.11,48.29
+ORD-1248,2023-09-06,b2ede6a2-bf93-41e7-8d15-15c6a4d9b5ea,Corporate,East,Office Supplies,Binders,795.96,0.28,100.95
+ORD-1249,2023-09-07,846f30e9-8867-42e5-b823-03ce51eed0db,Home Office,East,Technology,Accessories,411.48,0.18,292.91
+ORD-1250,2023-09-08,97562507-0ef8-4c95-95d7-c0337805fb7a,Corporate,South,Office Supplies,Binders,1271.21,0.03,297.78
+ORD-1251,2023-09-09,65e5c8fb-fce4-4157-baa7-7643b349dfef,Corporate,North,Technology,Chairs,367.9,0.04,58.03
+ORD-1252,2023-09-10,953857c4-3409-46e8-83a4-bdedea389265,Retail,South,Technology,Binders,110.63,0.16,28.39
+ORD-1253,2023-09-11,35786137-0a48-411d-a5e2-3b5f6d0d4c5d,Corporate,North,Furniture,Copiers,800.52,0.09,-57.96
+ORD-1254,2023-09-12,cf9a5172-aac0-46ee-b474-0953ce89d38d,Home Office,West,Office Supplies,Accessories,175.9,0.02,63.8
+ORD-1255,2023-09-13,3e987f7e-afdb-4260-9a1c-832923e5ebcc,Home Office,West,Office Supplies,Tables,1384.68,0.16,0.71
+ORD-1256,2023-09-14,f23f3280-2b1e-40b0-a170-99b299abb1c8,Corporate,North,Office Supplies,Binders,248.97,0.11,201.35
+ORD-1257,2023-09-15,2a9b8d53-dbcc-48b0-a20a-4b86fdba0f54,Retail,South,Furniture,Tables,506.33,0.03,-32.87
+ORD-1258,2023-09-16,ef31e614-d8e6-49fb-8440-058fe457a3a8,Home Office,East,Technology,Binders,1091.93,0.06,72.16
+ORD-1259,2023-09-17,614d86a6-a430-4bba-bab3-d126e0893ea3,Small Business,East,Technology,Binders,274.79,0.0,304.06
+ORD-1260,2023-09-18,59486c05-a978-412c-ae02-8d3a434c56b8,Small Business,West,Furniture,Binders,337.36,0.05,6.21
+ORD-1261,2023-09-19,a6588971-6d6c-4945-ad22-0432382c38dd,Retail,West,Technology,Phones,1301.59,0.17,228.34
+ORD-1262,2023-09-20,5433ba98-49a1-439e-ad0f-8bc91ca9eb5b,Small Business,West,Technology,Accessories,180.94,0.26,-14.83
+ORD-1263,2023-09-21,e7780397-cdfe-4ca7-9871-9e0cdaaf24bd,Small Business,North,Technology,Binders,515.05,0.28,251.28
+ORD-1264,2023-09-22,78d60817-443c-48e2-808b-2a9ceee8acee,Corporate,West,Furniture,Tables,1457.76,0.26,258.47
+ORD-1265,2023-09-23,4d3c055b-9ccb-4b70-95ba-7f55d78d8144,Small Business,North,Technology,Accessories,695.32,0.27,33.04
+ORD-1266,2023-09-24,72de9718-deea-4a73-a746-fb254e6fe847,Small Business,East,Furniture,Phones,1248.15,0.07,82.73
+ORD-1267,2023-09-25,863da5f2-3f6d-47df-a1f2-24d28ce129d0,Home Office,West,Technology,Phones,1223.13,0.26,37.26
+ORD-1268,2023-09-26,c1ffde81-4d06-4d78-b204-ea541172c424,Retail,North,Technology,Phones,907.04,0.28,132.26
+ORD-1269,2023-09-27,f3e2d67c-9452-4d03-86fb-2f2ae9ca75df,Retail,South,Technology,Copiers,238.54,0.01,156.26
+ORD-1270,2023-09-28,a22c5a7f-51e9-4857-b481-d08081671207,Retail,East,Technology,Tables,1296.51,0.04,-53.36
+ORD-1271,2023-09-29,5c9754e3-1bb4-41ea-aff1-02a2ad8e606d,Home Office,West,Office Supplies,Accessories,933.5,0.13,377.94
+ORD-1272,2023-09-30,522ca7a6-8adb-48c6-a04d-05d921ff534e,Home Office,South,Office Supplies,Chairs,119.46,0.22,-66.72
+ORD-1273,2023-10-01,224010dd-4b7f-40f4-8315-311e684b4088,Retail,South,Furniture,Chairs,712.84,0.01,295.27
+ORD-1274,2023-10-02,6bad6482-5046-4ca8-99b5-b6cf9067987b,Small Business,North,Furniture,Phones,245.32,0.15,-44.01
+ORD-1275,2023-10-03,3eb036f6-0520-4b75-bb84-ed2a81393a8a,Retail,South,Office Supplies,Chairs,1274.0,0.03,-40.86
+ORD-1276,2023-10-04,a40c1cf3-b8b6-4b0a-925e-0721a6142c03,Retail,North,Office Supplies,Binders,855.57,0.12,179.96
+ORD-1277,2023-10-05,afb8f0fd-6f75-48f3-b361-37b4e59d3805,Retail,North,Furniture,Copiers,1057.89,0.05,-40.02
+ORD-1278,2023-10-06,3d00cbf5-ab76-4352-8520-419641707b90,Home Office,North,Office Supplies,Tables,1097.65,0.14,129.95
+ORD-1279,2023-10-07,e9825b62-1e7d-42d4-8b46-95d8f24445d6,Home Office,West,Technology,Accessories,1126.75,0.1,78.83
+ORD-1280,2023-10-08,bdc4bd66-cb57-4f1d-8c3a-41ee54446580,Corporate,East,Furniture,Binders,1276.55,0.2,-15.56
+ORD-1281,2023-10-09,10b97cd0-eb54-49bd-81ab-28d97ebffadc,Retail,East,Furniture,Binders,628.38,0.16,338.83
+ORD-1282,2023-10-10,262da14e-a8cb-4263-9d59-c09bb108c4a9,Home Office,South,Office Supplies,Tables,1347.75,0.21,192.83
+ORD-1283,2023-10-11,5277e3f7-6f03-42ad-b058-b54437e6b07d,Home Office,South,Technology,Chairs,1084.4,0.05,71.08
+ORD-1284,2023-10-12,b1daf300-8834-4f7f-8b06-70dcf40c5b5a,Small Business,East,Office Supplies,Binders,930.06,0.14,42.74
+ORD-1285,2023-10-13,b4860c64-147b-4c56-bdbd-12f6c589bd78,Corporate,East,Office Supplies,Copiers,369.89,0.13,22.47
+ORD-1286,2023-10-14,3cb9fec0-50af-45e5-84d5-75863b3e38e2,Home Office,West,Office Supplies,Chairs,964.38,0.04,204.84
+ORD-1287,2023-10-15,e12230fd-ee2f-4392-b330-7f79a8f67591,Retail,East,Technology,Accessories,1348.36,0.18,143.62
+ORD-1288,2023-10-16,70253bea-e7ae-42dd-8346-16d6a766a917,Small Business,West,Furniture,Chairs,282.6,0.02,201.04
+ORD-1289,2023-10-17,e1340a91-3e2c-47a2-aba2-6b72f40d0b34,Corporate,East,Furniture,Copiers,1273.33,0.18,344.06
+ORD-1290,2023-10-18,6403260a-4fcb-41e3-bbb9-6d622e8678a3,Home Office,North,Technology,Tables,830.47,0.24,-26.32
+ORD-1291,2023-10-19,bea449a4-3c0e-4f3e-b85a-68b9c2411ea6,Retail,East,Technology,Binders,370.51,0.21,267.18
+ORD-1292,2023-10-20,9b9bb0d0-6e3a-4d8d-894b-5dad7c9ec26e,Corporate,South,Technology,Tables,820.85,0.21,-92.6
+ORD-1293,2023-10-21,7b14a501-a0d3-416a-accd-8cce27a56b8c,Retail,South,Technology,Phones,869.85,0.15,257.71
+ORD-1294,2023-10-22,ab4ff2ed-2d2f-437e-a507-6b8472edfb2d,Small Business,West,Furniture,Phones,445.44,0.29,43.51
+ORD-1295,2023-10-23,a5fedb08-f202-4fda-8aa2-98f7d423d830,Corporate,West,Technology,Phones,1315.48,0.09,-97.74
+ORD-1296,2023-10-24,61e854d9-4ac3-4d00-8f8b-9800b17317cc,Corporate,South,Furniture,Chairs,1052.55,0.24,10.5
+ORD-1297,2023-10-25,8ab39b7a-5498-4dd0-b010-348ade29c0b2,Home Office,South,Office Supplies,Phones,331.66,0.22,349.59
+ORD-1298,2023-10-26,d3293d4a-b838-4f15-bd4a-fae82e30c027,Corporate,West,Furniture,Phones,424.03,0.18,214.64
+ORD-1299,2023-10-27,48d426a8-9d2f-415d-a2ad-7aa0a60afa2b,Corporate,West,Technology,Chairs,1370.88,0.17,188.2
+ORD-1300,2023-10-28,3cb1f783-2c13-490c-8e06-b26efce32eca,Small Business,West,Technology,Tables,766.19,0.01,-26.64
+ORD-1301,2023-10-29,90981160-1541-4fab-81f6-cf1ba74381ba,Small Business,West,Furniture,Binders,105.19,0.29,276.78
+ORD-1302,2023-10-30,2d5677fd-f5f3-4c72-a370-5f659cd0e6c3,Small Business,East,Technology,Tables,1158.39,0.2,113.1
+ORD-1303,2023-10-31,b1aac1dc-23ad-4d21-a83a-7288f6a25933,Retail,East,Furniture,Tables,1291.61,0.29,-3.62
+ORD-1304,2023-11-01,f2ab1544-9c13-48cc-8e6e-292510f6407a,Retail,South,Furniture,Binders,1003.37,0.02,218.91
+ORD-1305,2023-11-02,4d557c67-3d19-4e56-b023-6b056a425601,Home Office,East,Technology,Chairs,1344.52,0.26,122.42
+ORD-1306,2023-11-03,a09e4093-8443-46a8-b438-5ba46f9ea347,Corporate,West,Technology,Tables,1090.7,0.27,340.59
+ORD-1307,2023-11-04,0633e7ba-7449-4c94-b07a-53db1e27121e,Corporate,South,Technology,Chairs,360.85,0.23,178.26
+ORD-1308,2023-11-05,1f827d42-1c9f-479e-97d0-2db7dd4f7ab7,Home Office,South,Office Supplies,Copiers,877.67,0.06,352.64
+ORD-1309,2023-11-06,0b2fd713-0920-493d-95bd-8c50616a4715,Corporate,South,Technology,Phones,324.8,0.04,-37.7
+ORD-1310,2023-11-07,ed538483-fd04-43fa-8f47-d0b9fd560a6f,Retail,North,Office Supplies,Phones,828.08,0.16,207.96
+ORD-1311,2023-11-08,8c2d775f-87b4-4f04-b3c3-de43a2b487f4,Corporate,West,Office Supplies,Binders,192.36,0.01,320.93
+ORD-1312,2023-11-09,487d46ca-0f57-4055-b192-e43aa1f34ae6,Small Business,East,Technology,Chairs,1005.0,0.16,116.21
+ORD-1313,2023-11-10,a607de99-8f15-4d47-95a9-35e5868f7f5a,Home Office,North,Office Supplies,Copiers,1013.69,0.21,-61.59
+ORD-1314,2023-11-11,8f32d2e4-83a5-4b2b-b49d-61c9b5c01c10,Corporate,South,Furniture,Chairs,1442.36,0.24,82.38
+ORD-1315,2023-11-12,c0a6dd49-1feb-4603-a852-23cad2434806,Corporate,East,Office Supplies,Chairs,820.16,0.05,-60.27
+ORD-1316,2023-11-13,b541ff1a-576b-4448-b419-6a0d7a95ccd1,Home Office,East,Office Supplies,Chairs,1387.21,0.05,-56.74
+ORD-1317,2023-11-14,06194a79-5329-4baa-85c3-4746e7419593,Retail,East,Furniture,Phones,208.83,0.28,191.32
+ORD-1318,2023-11-15,0d0b3d10-bb66-47a3-8da6-bcf58b871881,Small Business,North,Furniture,Tables,1185.96,0.26,269.43
+ORD-1319,2023-11-16,f6ad8e2a-d75f-4d00-a346-a4abb6ba8db0,Corporate,East,Furniture,Binders,687.97,0.29,-80.91
+ORD-1320,2023-11-17,dcfba7b8-6742-40a7-a008-9b335a21a451,Small Business,South,Furniture,Binders,1223.75,0.11,325.68
+ORD-1321,2023-11-18,5204178b-5390-48c7-9979-6d67a6391cac,Home Office,West,Office Supplies,Copiers,1277.69,0.13,291.37
+ORD-1322,2023-11-19,f43f9a98-8046-4d24-9bc6-5ef320488f99,Home Office,East,Office Supplies,Binders,1167.36,0.07,75.01
+ORD-1323,2023-11-20,adc69437-eb5c-49f8-96df-57cb7a0fdf8d,Retail,East,Furniture,Chairs,777.97,0.21,107.2
+ORD-1324,2023-11-21,69ee67d9-1330-425d-8c85-49af55d6a742,Home Office,South,Technology,Chairs,135.15,0.03,251.4
+ORD-1325,2023-11-22,788c5408-5a2d-4e28-9592-2103b812398e,Home Office,East,Furniture,Copiers,1083.41,0.26,40.58
+ORD-1326,2023-11-23,9f84a768-1d1d-40cc-b9ea-404064b2d075,Corporate,South,Furniture,Phones,1068.46,0.26,-9.15
+ORD-1327,2023-11-24,18817f45-db78-4054-a950-bf200ede2887,Home Office,South,Furniture,Binders,1375.34,0.19,-73.27
+ORD-1328,2023-11-25,cf18e8b9-a8bf-4f30-86fb-6aa3ddeddc15,Corporate,East,Office Supplies,Accessories,1377.33,0.09,146.01
+ORD-1329,2023-11-26,06cae75c-07cb-44d8-82db-b6080bc45adc,Retail,East,Office Supplies,Accessories,1451.7,0.09,110.32
+ORD-1330,2023-11-27,d3ff394c-e34f-4bf8-99b3-0b421b5a9049,Corporate,South,Technology,Copiers,1417.27,0.07,39.39
+ORD-1331,2023-11-28,60f57f1f-0144-4101-a46b-f511e532a27f,Corporate,North,Office Supplies,Accessories,875.9,0.25,-1.02
+ORD-1332,2023-11-29,515fb0b2-b4ac-48cd-b4b4-12b4baa7eedf,Retail,West,Furniture,Accessories,680.49,0.14,154.51
+ORD-1333,2023-11-30,20dddb8d-127a-490d-8ed3-89453ea87a4a,Retail,North,Office Supplies,Phones,255.89,0.22,98.28
+ORD-1334,2023-12-01,ea8c08da-2ff2-4d9b-87ff-92ee183f107e,Small Business,East,Office Supplies,Tables,207.58,0.16,208.96
+ORD-1335,2023-12-02,4e6a694c-9f5d-486c-92b5-b4ff7ee0bb97,Home Office,East,Technology,Accessories,727.13,0.07,-43.66
+ORD-1336,2023-12-03,bcffe752-5416-4c1f-b13f-b441a47284f5,Retail,East,Furniture,Binders,215.49,0.03,354.44
+ORD-1337,2023-12-04,b6423bd6-14e4-4f35-aed3-298073f31a97,Retail,West,Furniture,Chairs,471.5,0.22,186.21
+ORD-1338,2023-12-05,36d81c95-f79b-4114-a8b2-d87639cf7cc1,Retail,East,Technology,Chairs,1007.36,0.01,-43.29
+ORD-1339,2023-12-06,e70466a8-3905-4315-bd34-d143bf9398d9,Small Business,East,Office Supplies,Phones,474.05,0.07,63.74
+ORD-1340,2023-12-07,1cb652f0-7b4f-447b-8983-8d99b72b2699,Retail,West,Technology,Phones,734.83,0.29,91.88
+ORD-1341,2023-12-08,571fce22-71f7-4627-8856-b1650c34ae0e,Retail,East,Furniture,Tables,349.08,0.22,265.0
+ORD-1342,2023-12-09,40781ce4-b767-45f0-a51a-44f2e4ad41d0,Small Business,East,Technology,Copiers,694.68,0.15,286.09
+ORD-1343,2023-12-10,0c1e3baa-4cf8-4b73-b170-141b48f1d36d,Home Office,South,Technology,Accessories,1377.54,0.11,-8.33
+ORD-1344,2023-12-11,c89e9045-ef94-44fe-8acc-326d7e0938c8,Small Business,West,Office Supplies,Chairs,958.28,0.01,373.15
+ORD-1345,2023-12-12,45fceb4e-7ff3-4f00-bf30-a259ad2bc1a7,Small Business,East,Technology,Binders,1226.25,0.04,99.91
+ORD-1346,2023-12-13,fcd4ac7d-dac0-4eb3-b45c-74afff8b1a41,Home Office,East,Office Supplies,Binders,170.74,0.03,136.31
+ORD-1347,2023-12-14,cec77930-fbdc-4c4f-997c-11af1ffeabca,Home Office,West,Technology,Chairs,685.8,0.14,350.46
+ORD-1348,2023-12-15,3edc9b86-68ed-404f-99d8-c93a1a36f861,Home Office,North,Office Supplies,Tables,1167.05,0.24,328.23
+ORD-1349,2023-12-16,3180809d-5ce5-4ed5-85d6-35cad5de0509,Retail,North,Technology,Tables,497.81,0.08,44.05
+ORD-1350,2023-12-17,e0221184-e2fd-448f-b9eb-906ba22097f0,Retail,West,Office Supplies,Chairs,693.13,0.28,239.16
+ORD-1351,2023-12-18,4db5d08e-ea09-4125-b824-0133beb36264,Small Business,East,Furniture,Tables,1434.94,0.11,48.63
+ORD-1352,2023-12-19,b76d690f-ba95-427d-be37-b45910c28260,Small Business,South,Furniture,Phones,1010.49,0.01,22.77
+ORD-1353,2023-12-20,42f3fb55-bc94-4f13-9a0d-110b46ec6396,Small Business,East,Technology,Chairs,1219.46,0.14,374.66
+ORD-1354,2023-12-21,99ad69c4-61ad-4b99-85c8-9b5bd4d137b7,Corporate,East,Technology,Copiers,1061.6,0.2,123.6
+ORD-1355,2023-12-22,9af94602-8ca2-4601-b4cd-deb755820671,Corporate,East,Furniture,Copiers,554.81,0.1,355.27
+ORD-1356,2023-12-23,4e9aeca1-a21a-43e7-bf7a-ab57617d64b3,Retail,East,Technology,Binders,1040.99,0.29,217.81
+ORD-1357,2023-12-24,df751e9f-850b-43c1-bb8d-3f8e855637ad,Small Business,East,Office Supplies,Copiers,1024.15,0.18,269.02
+ORD-1358,2023-12-25,7891ea45-b614-4799-98ee-bb6bd5284ce5,Home Office,North,Office Supplies,Chairs,1114.63,0.08,-82.92
+ORD-1359,2023-12-26,7ee11c04-9423-452a-ac27-08ee8c0e86d0,Small Business,South,Technology,Phones,1413.0,0.15,356.37
+ORD-1360,2023-12-27,8ca830bb-f26e-4090-9f41-9904e6f0e690,Corporate,West,Office Supplies,Accessories,1196.67,0.19,101.9
+ORD-1361,2023-12-28,9786645c-323b-4592-bd69-7b0a20d9cc96,Home Office,North,Technology,Copiers,330.11,0.12,304.93
+ORD-1362,2023-12-29,ec860d1d-5801-4705-8f43-2d26d7a0360c,Retail,North,Office Supplies,Chairs,724.5,0.29,269.35
+ORD-1363,2023-12-30,9e086ccb-c5cc-4032-9b66-6d55c2020c55,Home Office,South,Furniture,Accessories,346.7,0.21,359.98
+ORD-1364,2023-12-31,d7af6f3a-09c5-4b06-a248-fcde57294cf5,Corporate,East,Technology,Copiers,768.67,0.21,-46.89
+ORD-1365,2024-01-01,22945fe2-2b92-4040-97d8-d74258965c1c,Corporate,West,Furniture,Accessories,196.65,0.21,312.39
+ORD-1366,2024-01-02,6563582e-7ce5-4989-ac80-bc61a8ac0502,Small Business,South,Technology,Phones,488.01,0.1,360.27
+ORD-1367,2024-01-03,f426eb9a-e4ac-4f13-917f-dda6f5ce5ac4,Small Business,South,Office Supplies,Tables,482.16,0.07,233.56
+ORD-1368,2024-01-04,cacc6fbf-be6b-4e04-bbc0-390511359642,Home Office,North,Furniture,Phones,1314.76,0.09,-99.8
+ORD-1369,2024-01-05,1ffab5cf-8b38-40d2-b47f-70eff74b8b6e,Corporate,East,Technology,Phones,948.53,0.21,251.3
+ORD-1370,2024-01-06,6e7b95a5-ab33-4e06-9279-b74c645e380c,Corporate,West,Technology,Accessories,947.78,0.1,261.12
+ORD-1371,2024-01-07,3f919a8d-57d4-445f-ba61-2ebf68604eff,Retail,South,Furniture,Binders,1086.36,0.01,161.08
+ORD-1372,2024-01-08,258509ed-a69b-4868-9009-b200e7e3f99c,Corporate,East,Technology,Tables,198.28,0.26,189.39
+ORD-1373,2024-01-09,6b83c373-96a3-4632-b0df-69db70a43e03,Retail,East,Office Supplies,Binders,794.21,0.11,19.03
+ORD-1374,2024-01-10,86756a69-5aac-4d7a-a99a-83db7d83d032,Retail,East,Technology,Phones,1269.44,0.03,-13.1
+ORD-1375,2024-01-11,445c0095-8a78-4c2a-a6c1-dd6918157753,Corporate,West,Technology,Chairs,481.36,0.23,260.47
+ORD-1376,2024-01-12,3bbc2429-7454-4f30-bb94-a75724d3c69e,Small Business,East,Office Supplies,Binders,602.87,0.08,110.28
+ORD-1377,2024-01-13,c8170bb6-ad2a-46a4-bcd0-088f1adb031c,Retail,West,Office Supplies,Copiers,56.91,0.26,13.0
+ORD-1378,2024-01-14,eb7beb1b-4ddd-478d-9b66-d6af0faac4dd,Retail,South,Furniture,Phones,1298.81,0.25,398.65
+ORD-1379,2024-01-15,e6cf5800-8dc6-4ea9-8d8e-2b0145d8b9ee,Small Business,North,Technology,Chairs,171.34,0.1,306.49
+ORD-1380,2024-01-16,b25f117d-094a-4318-afb0-c5612b6c05fe,Retail,East,Furniture,Binders,1454.91,0.2,71.78
+ORD-1381,2024-01-17,ac8706bc-b204-4267-bd35-68648799e029,Home Office,South,Technology,Accessories,670.78,0.2,-43.74
+ORD-1382,2024-01-18,9909b730-8e55-48bb-a905-46e381de6e3d,Home Office,North,Furniture,Phones,1049.81,0.3,201.82
+ORD-1383,2024-01-19,8a677e11-abfb-4848-8e76-517f067fd474,Small Business,West,Office Supplies,Chairs,1237.69,0.1,174.61
+ORD-1384,2024-01-20,f6ede7eb-f0d3-49b3-b4a2-be11de9b24aa,Small Business,East,Technology,Tables,1023.03,0.28,391.89
+ORD-1385,2024-01-21,2df37944-a0a1-4d5e-b9b4-1ef818ce4dd7,Corporate,South,Office Supplies,Phones,1177.27,0.03,111.19
+ORD-1386,2024-01-22,de0bc3fb-e833-41e9-8532-e01dacf60e3e,Home Office,South,Technology,Phones,1434.59,0.02,191.83
+ORD-1387,2024-01-23,c12df5c1-e6da-47a2-ba05-52a57a914c6d,Small Business,South,Technology,Accessories,1300.82,0.15,326.11
+ORD-1388,2024-01-24,559eb203-f05e-4371-bb9a-fe72b11339ce,Corporate,North,Technology,Phones,75.7,0.11,394.18
+ORD-1389,2024-01-25,bd44f51b-5238-4cae-b28d-30c3d1c6d113,Small Business,East,Furniture,Binders,241.45,0.04,363.31
+ORD-1390,2024-01-26,57e4e20c-2d06-4670-b38e-4565ae067606,Corporate,East,Technology,Phones,1236.66,0.06,140.26
+ORD-1391,2024-01-27,633ab6ba-16a7-4514-a9a0-8b1990d74a0a,Home Office,East,Office Supplies,Phones,1080.31,0.21,-70.05
+ORD-1392,2024-01-28,494cac81-833b-4096-8259-bdcd37ef480b,Home Office,East,Technology,Phones,239.37,0.16,265.48
+ORD-1393,2024-01-29,d9a5133b-d0c8-4d0a-90f3-2ec693f959a6,Corporate,West,Furniture,Accessories,1075.01,0.03,342.38
+ORD-1394,2024-01-30,54519f6f-05fe-414f-9eb8-cfd6de4d5492,Home Office,West,Office Supplies,Phones,144.54,0.23,336.54
+ORD-1395,2024-01-31,68c8fbfb-33b6-4b74-b931-9941f2bd10f2,Small Business,West,Technology,Phones,974.41,0.16,241.34
+ORD-1396,2024-02-01,bc7fa204-f93e-4edc-965a-41cd10511bd5,Small Business,North,Furniture,Chairs,235.06,0.02,-35.7
+ORD-1397,2024-02-02,a5e21086-172c-441a-aefe-5fb50aa34767,Corporate,North,Office Supplies,Binders,1115.92,0.25,189.61
+ORD-1398,2024-02-03,fb222f15-f808-462f-8e6e-a7a61f6bf56b,Small Business,North,Technology,Chairs,223.08,0.12,-20.57
+ORD-1399,2024-02-04,fb7b2672-0723-4980-b6d2-c30f5fc1d314,Corporate,East,Office Supplies,Tables,775.23,0.18,191.93
+ORD-1400,2024-02-05,01e5a50b-3197-4742-ba59-a1ba46d0a10e,Retail,North,Technology,Binders,910.11,0.01,271.9
+ORD-1401,2024-02-06,fd1c42a8-0336-42d2-b63e-9421acd4d4e2,Corporate,South,Technology,Tables,260.17,0.29,10.93
+ORD-1402,2024-02-07,c845c9d3-88bf-47f2-8e44-f8fd63f7f9d5,Corporate,West,Technology,Copiers,526.33,0.01,296.03
+ORD-1403,2024-02-08,f912bc56-0bd4-4063-916c-37ac20d91388,Small Business,South,Furniture,Copiers,1379.6,0.08,66.75
+ORD-1404,2024-02-09,6349ac6e-a800-4484-b3ff-71868096ac54,Small Business,South,Furniture,Accessories,1157.86,0.06,137.09
+ORD-1405,2024-02-10,a3274383-d517-450d-a643-269a38320623,Home Office,East,Technology,Chairs,751.5,0.22,241.63
+ORD-1406,2024-02-11,96a90e0c-71df-4463-8b44-0921b2535641,Home Office,North,Office Supplies,Phones,630.0,0.21,232.4
+ORD-1407,2024-02-12,e57aed6a-e598-48ab-93dc-9670295a00b2,Retail,North,Technology,Chairs,1062.97,0.01,340.66
+ORD-1408,2024-02-13,10196c59-b4de-4258-827f-be4de542dca1,Small Business,West,Office Supplies,Chairs,1157.63,0.11,112.78
+ORD-1409,2024-02-14,82565e26-d344-4b38-aa6f-130dd21f8780,Corporate,North,Technology,Binders,1450.04,0.1,-0.02
+ORD-1410,2024-02-15,ec06a558-170c-4f29-b59b-06ff26e1f8de,Corporate,South,Technology,Tables,350.47,0.23,200.15
+ORD-1411,2024-02-16,d518504f-bf52-495e-bf18-e036a8086635,Retail,North,Furniture,Binders,1282.21,0.18,179.59
+ORD-1412,2024-02-17,926c4cea-e43d-4f74-8bca-bf20c12cc2b8,Home Office,West,Office Supplies,Binders,940.6,0.01,-63.94
+ORD-1413,2024-02-18,f4f2ebda-615a-49eb-af11-b20d90eee030,Retail,East,Office Supplies,Phones,534.92,0.21,342.8
+ORD-1414,2024-02-19,774ce77c-c0eb-4394-ab25-5a626a5fd13c,Retail,East,Technology,Accessories,86.17,0.27,225.2
+ORD-1415,2024-02-20,a1e8965c-4038-4655-94d6-bebb67751bc8,Home Office,South,Furniture,Tables,233.79,0.26,103.47
+ORD-1416,2024-02-21,5304304f-6f9d-45f9-b7d1-54ef1c65be6a,Corporate,North,Technology,Chairs,769.71,0.24,4.74
+ORD-1417,2024-02-22,fdab31b2-2152-473f-ba1a-434bdf892742,Small Business,East,Technology,Binders,1217.94,0.02,-46.9
+ORD-1418,2024-02-23,3d3a8021-0208-43f5-8231-d9a28ba94336,Retail,South,Technology,Binders,86.16,0.24,221.32
+ORD-1419,2024-02-24,f1c4cb47-b5bf-437e-b9cf-a9d35e5df169,Retail,East,Technology,Binders,1016.09,0.15,-43.31
+ORD-1420,2024-02-25,a3a6a245-0d3c-4ede-a24e-292da3d4d3a6,Small Business,East,Office Supplies,Binders,368.07,0.23,161.24
+ORD-1421,2024-02-26,36b11a32-b234-4856-9042-7bc69e53da05,Home Office,North,Office Supplies,Phones,608.29,0.04,322.56
+ORD-1422,2024-02-27,5e79508a-ba30-45dc-ac65-ff1931f6b2b3,Corporate,West,Office Supplies,Copiers,1281.48,0.2,167.1
+ORD-1423,2024-02-28,ca5cfc55-16df-4ef6-a568-2ae8c0154dda,Retail,North,Office Supplies,Phones,1033.41,0.12,87.71
+ORD-1424,2024-02-29,956bd9c3-b989-4747-9589-a00607608e0b,Small Business,West,Technology,Binders,1130.21,0.25,257.21
+ORD-1425,2024-03-01,1daae830-d421-490f-831a-adda479d7111,Home Office,North,Technology,Phones,1067.87,0.26,173.78
+ORD-1426,2024-03-02,ffddafa2-b556-4e57-9150-ec57ad35c86d,Small Business,South,Office Supplies,Accessories,78.55,0.19,-27.14
+ORD-1427,2024-03-03,628e58d5-934e-4fc2-b90f-2d831dc66d8c,Small Business,South,Furniture,Binders,1119.6,0.27,-57.97
+ORD-1428,2024-03-04,fbbfa20f-c629-417c-930f-8451d9aa0d61,Corporate,North,Office Supplies,Phones,1057.55,0.1,100.86
+ORD-1429,2024-03-05,6c7dff84-d429-4da9-9ddc-c76c07e753d6,Corporate,South,Furniture,Accessories,1244.04,0.23,112.54
+ORD-1430,2024-03-06,e42c4a3b-495f-4cb0-b12e-5fcd75c26504,Small Business,North,Office Supplies,Chairs,692.8,0.13,-62.15
+ORD-1431,2024-03-07,44f9d662-83fc-466f-821b-fb09d0089c9a,Corporate,West,Technology,Chairs,861.07,0.17,244.94
+ORD-1432,2024-03-08,3b5d194c-5df1-454f-9b5d-867900138886,Retail,East,Office Supplies,Chairs,1306.95,0.13,179.06
+ORD-1433,2024-03-09,34df9932-9b0e-454c-8d10-d43fde277a8d,Corporate,West,Furniture,Phones,225.56,0.05,233.34
+ORD-1434,2024-03-10,ea546588-d282-4209-8d4a-2bbb83bad7f3,Retail,West,Office Supplies,Phones,951.73,0.29,-64.19
+ORD-1435,2024-03-11,cc5972cf-2762-481c-bebb-1131e47dc2ad,Retail,South,Technology,Chairs,671.22,0.29,288.8
+ORD-1436,2024-03-12,1d485347-6958-472e-b940-2825b5a4e932,Corporate,West,Technology,Phones,1054.32,0.06,347.31
+ORD-1437,2024-03-13,65d06147-3a64-428c-a46f-24ac28148158,Home Office,North,Technology,Chairs,1480.52,0.09,282.66
+ORD-1438,2024-03-14,4a29b64b-5705-4837-9758-9611f61f2d41,Small Business,South,Furniture,Binders,593.76,0.28,-66.06
+ORD-1439,2024-03-15,16ea0274-ae55-4c9b-8b57-c40d684f4698,Small Business,East,Technology,Binders,526.04,0.22,-89.92
+ORD-1440,2024-03-16,82ae2463-7f7d-416c-b538-908843ef931e,Home Office,East,Furniture,Copiers,77.32,0.29,397.54
+ORD-1441,2024-03-17,b15780ae-37a8-4311-826c-99b863c5b40d,Corporate,East,Office Supplies,Accessories,445.42,0.16,336.22
+ORD-1442,2024-03-18,f3b98a72-6e79-4d98-92a0-3df0123d67ca,Home Office,North,Technology,Phones,293.54,0.2,0.46
+ORD-1443,2024-03-19,e1f31b52-41a2-4842-90b2-d7857a9f8b6c,Corporate,North,Office Supplies,Tables,323.53,0.09,107.81
+ORD-1444,2024-03-20,38df782f-4a5f-4c2c-8f7d-089986776f7a,Retail,West,Office Supplies,Chairs,59.59,0.15,153.77
+ORD-1445,2024-03-21,fd5da334-0bae-4ca8-ac72-502e37305c5c,Home Office,North,Office Supplies,Copiers,1224.0,0.21,163.04
+ORD-1446,2024-03-22,1661c284-1f10-47c2-ad61-d6303aef1754,Corporate,East,Furniture,Tables,608.5,0.16,156.34
+ORD-1447,2024-03-23,d73a4515-2a20-4a72-8f0b-f6e408c5b469,Small Business,North,Furniture,Tables,117.36,0.29,359.23
+ORD-1448,2024-03-24,8da33ba3-2a12-426b-8bc5-8cc4f3f257b2,Home Office,East,Furniture,Phones,308.85,0.28,-16.37
+ORD-1449,2024-03-25,13c2efe3-42d5-4285-b1ad-9d1caea5c505,Home Office,East,Office Supplies,Binders,247.1,0.23,356.1
+ORD-1450,2024-03-26,36750149-0dfd-47b2-88c0-02528fc9992a,Home Office,North,Furniture,Chairs,980.28,0.1,388.88
+ORD-1451,2024-03-27,bd2d2f97-0343-4e50-8d03-7e5df11e84d0,Small Business,North,Technology,Copiers,1390.0,0.0,-31.07
+ORD-1452,2024-03-28,0279a8c3-8d4e-4c0b-9bee-f7f3c52e2337,Home Office,East,Technology,Accessories,182.12,0.12,26.96
+ORD-1453,2024-03-29,4176adce-0cf1-474c-840d-986b76294c16,Retail,East,Office Supplies,Phones,330.01,0.1,3.92
+ORD-1454,2024-03-30,6bfec9da-3f44-42ef-9edb-df63459f4330,Small Business,West,Technology,Chairs,973.93,0.15,35.88
+ORD-1455,2024-03-31,cf44034c-2dfa-40e4-b77a-93787deff7ca,Retail,West,Technology,Chairs,1179.46,0.2,176.54
+ORD-1456,2024-04-01,039b7ce9-93e7-4c8b-8e9a-c2ea2310ff48,Home Office,East,Office Supplies,Binders,1168.14,0.07,146.22
+ORD-1457,2024-04-02,e07e2fba-6de8-452b-bd59-25cc7a51a78b,Small Business,South,Furniture,Copiers,1090.42,0.24,-48.04
+ORD-1458,2024-04-03,d35ae373-4c82-4dd2-bcb1-117d00250372,Retail,East,Furniture,Chairs,1476.07,0.11,87.22
+ORD-1459,2024-04-04,a1632005-7f5f-4f4e-8796-cb14b1b2e2c3,Corporate,North,Technology,Chairs,1179.01,0.28,45.53
+ORD-1460,2024-04-05,2209a6fb-34bc-424a-bf6f-c2a9cd3bd52f,Corporate,East,Office Supplies,Phones,1291.3,0.22,370.0
+ORD-1461,2024-04-06,556f6924-adb5-44c8-8c90-912868f860c8,Corporate,North,Office Supplies,Accessories,564.47,0.04,322.34
+ORD-1462,2024-04-07,8ca596f7-b9cf-4c63-b4aa-fabe01a0e9fe,Corporate,South,Office Supplies,Accessories,1394.86,0.19,85.21
+ORD-1463,2024-04-08,01c1002f-c94d-476e-ab8a-7bb504ca5c60,Small Business,North,Technology,Chairs,1125.97,0.19,308.57
+ORD-1464,2024-04-09,c7ab5f35-e359-4933-b75b-780799f97d51,Home Office,East,Technology,Binders,1300.35,0.1,217.71
+ORD-1465,2024-04-10,6cef2b68-419d-439d-8941-55c505de3efa,Corporate,West,Furniture,Phones,421.56,0.24,80.58
+ORD-1466,2024-04-11,1485d7ab-5530-41d4-9a27-46b495e35013,Home Office,South,Office Supplies,Chairs,351.83,0.24,368.08
+ORD-1467,2024-04-12,231dd13d-f105-4d32-b943-8ec7e6391ac7,Home Office,North,Office Supplies,Copiers,493.42,0.15,297.35
+ORD-1468,2024-04-13,f14aa8d4-5484-4a4b-9f41-589ae9b97978,Retail,West,Furniture,Copiers,569.97,0.11,303.31
+ORD-1469,2024-04-14,409141d6-79d3-4989-b9ed-17c1907f004a,Home Office,West,Office Supplies,Binders,1093.92,0.27,-62.78
+ORD-1470,2024-04-15,a00ead2a-cadb-44c4-8ec2-cf6c3c343933,Retail,East,Furniture,Binders,511.18,0.25,283.82
+ORD-1471,2024-04-16,0102f66f-db3a-4798-8815-c05ea364dc54,Retail,East,Office Supplies,Tables,1261.0,0.03,278.44
+ORD-1472,2024-04-17,8420abd3-4aa7-4063-9f41-a5c2cf0dae41,Small Business,North,Office Supplies,Tables,189.01,0.11,202.45
+ORD-1473,2024-04-18,205748cc-80e8-49c2-93b4-a80aa1722295,Small Business,South,Technology,Tables,74.7,0.08,362.73
+ORD-1474,2024-04-19,1d113317-027f-40a7-9337-eb9b2f5e54d4,Home Office,North,Office Supplies,Phones,383.25,0.12,59.47
+ORD-1475,2024-04-20,e6491240-bf64-4936-b370-2600ec74b08e,Corporate,South,Furniture,Tables,656.35,0.14,-38.53
+ORD-1476,2024-04-21,de801ee2-db60-482d-9f66-3dfa55606a69,Retail,South,Furniture,Binders,1087.35,0.07,262.69
+ORD-1477,2024-04-22,93a00f35-6ae4-4110-a9ae-b12b18630333,Small Business,South,Furniture,Binders,947.31,0.28,-15.62
+ORD-1478,2024-04-23,be003049-b563-4ccd-bc3f-95471b7b4589,Retail,South,Office Supplies,Chairs,888.55,0.23,168.92
+ORD-1479,2024-04-24,b10b2546-fe79-46a9-a5ff-7278ff0092b7,Corporate,East,Technology,Binders,196.55,0.06,-9.24
+ORD-1480,2024-04-25,d206055e-3ed6-426f-9373-4095e6419ee5,Retail,West,Technology,Tables,1142.26,0.06,236.33
+ORD-1481,2024-04-26,8f6253c2-fc6f-4e57-ba42-fe6dab0e411d,Small Business,West,Office Supplies,Phones,1187.44,0.14,292.88
+ORD-1482,2024-04-27,94d49f8d-c660-4ec6-a0c7-1733593990cf,Small Business,North,Furniture,Chairs,848.51,0.12,68.86
+ORD-1483,2024-04-28,d243f25a-429e-4500-8382-402781421aa0,Corporate,North,Technology,Binders,834.88,0.09,370.08
+ORD-1484,2024-04-29,27dce2e3-7965-4e50-9773-d4cbc6622fdf,Home Office,West,Office Supplies,Copiers,428.09,0.18,-12.61
+ORD-1485,2024-04-30,b310e52d-ad13-4d53-8ab3-1d063dbf6122,Retail,West,Office Supplies,Chairs,791.61,0.17,-79.25
+ORD-1486,2024-05-01,e0ad6106-e76c-4759-9d7e-76a9eb51d891,Small Business,East,Technology,Binders,382.0,0.04,366.99
+ORD-1487,2024-05-02,10ae5108-8191-4d0c-9476-da1bd9666e53,Corporate,North,Office Supplies,Copiers,373.56,0.15,369.47
+ORD-1488,2024-05-03,c7f82ec5-5748-4cf5-9c64-37b393f871b4,Small Business,East,Furniture,Phones,805.73,0.21,-41.07
+ORD-1489,2024-05-04,65333679-1b7f-4419-ab3a-e2f4bbba5f78,Corporate,South,Technology,Tables,228.51,0.16,128.86
+ORD-1490,2024-05-05,27bb8524-7b12-4af4-8236-19f1b95374e7,Home Office,West,Office Supplies,Binders,1450.57,0.03,77.39
+ORD-1491,2024-05-06,94c6d037-a411-4bbb-ba4a-b326c97cd61f,Home Office,North,Furniture,Chairs,1194.75,0.16,175.57
+ORD-1492,2024-05-07,538d6b4d-251a-40a0-9430-218cb3583287,Small Business,South,Office Supplies,Binders,262.28,0.14,389.65
+ORD-1493,2024-05-08,e91f24c3-e23f-4370-a219-51f8cc336c2a,Home Office,East,Technology,Tables,627.62,0.16,366.88
+ORD-1494,2024-05-09,78fc6d6e-c8ec-4a59-8867-4cf5a5c2696a,Retail,North,Furniture,Accessories,1204.99,0.24,302.51
+ORD-1495,2024-05-10,5a0cbb61-04a9-421f-991f-05526c2e0302,Home Office,West,Technology,Accessories,332.93,0.12,-65.98
+ORD-1496,2024-05-11,ed8f8ec7-b004-4461-b8e7-f12ac98fba4e,Corporate,West,Furniture,Tables,244.63,0.22,176.92
+ORD-1497,2024-05-12,ae72f294-bd2d-4a78-8c50-fc0ada2853bd,Home Office,East,Furniture,Copiers,551.2,0.18,147.46
+ORD-1498,2024-05-13,5869e1b7-e18a-4b2d-8316-2f23b34efe2a,Small Business,West,Technology,Tables,705.77,0.1,250.57
+ORD-1499,2024-05-14,26d35f5a-5082-42e3-a0a1-9e0109d4db87,Corporate,West,Furniture,Phones,1021.22,0.1,-19.97
